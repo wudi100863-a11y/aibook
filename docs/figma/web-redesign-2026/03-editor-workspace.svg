@@ -1,0 +1,56 @@
+<svg width="1440" height="1024" viewBox="0 0 1440 1024" fill="none" xmlns="http://www.w3.org/2000/svg">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1440" y2="1024"><stop stop-color="#FBFDFF"/><stop offset=".54" stop-color="#F5FAFF"/><stop offset="1" stop-color="#FFF8EF"/></linearGradient>
+<filter id="s" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="20" stdDeviation="26" flood-color="#17324D" flood-opacity=".10"/></filter>
+<style>.title{font-family:"PingFang SC","Microsoft YaHei",sans-serif;font-size:26px;font-weight:850;fill:#152033}.h2{font-family:"PingFang SC","Microsoft YaHei",sans-serif;font-size:19px;font-weight:850;fill:#152033}.body{font-family:"Songti SC","SimSun",serif;font-size:22px;font-weight:500;fill:#23314A}.ui{font-family:"PingFang SC","Microsoft YaHei",sans-serif;font-size:15px;font-weight:500;fill:#52657D}.small{font-family:"PingFang SC","Microsoft YaHei",sans-serif;font-size:13px;font-weight:750;fill:#74859C}.tiny{font-family:"PingFang SC","Microsoft YaHei",sans-serif;font-size:11px;font-weight:750;fill:#8291A5}.blue{fill:#2F73FF}.white{fill:#fff}</style>
+</defs>
+<rect width="1440" height="1024" fill="url(#bg)"/>
+<g transform="translate(24 24)"><rect width="1392" height="72" rx="28" fill="#FFFFFF" fill-opacity=".74" stroke="#FFFFFF"/><circle cx="38" cy="36" r="17" fill="#172235"/><text x="66" y="43" class="h2">墨境 AI</text><rect x="316" y="18" width="244" height="36" rx="18" fill="#F3F8FF"/><text x="340" y="41" class="small">AI 创作</text><text x="426" y="41" class="small blue">正文写作</text><text x="1012" y="43" class="small">已保存 · 1,248 字</text><rect x="1168" y="18" width="102" height="36" rx="18" fill="#EAF4FF"/><text x="1196" y="41" class="tiny blue">导出</text><rect x="1288" y="18" width="88" height="36" rx="18" fill="#172235"/><text x="1314" y="41" class="tiny white">发布前检查</text></g>
+
+<g filter="url(#s)" transform="translate(56 138)">
+<rect width="258" height="774" rx="38" fill="#FFFFFF" fill-opacity=".64" stroke="#FFFFFF"/>
+<text x="28" y="50" class="title">章节</text>
+<rect x="28" y="88" width="202" height="46" rx="23" fill="#172235"/><text x="52" y="117" class="small white">第 3 章 山雨欲来</text>
+<text x="28" y="168" class="small">第一卷 · 入局</text>
+<text x="28" y="208" class="ui">01 穿越寒门</text>
+<text x="28" y="250" class="ui">02 军令疑云</text>
+<text x="28" y="292" class="ui blue">03 山雨欲来</text>
+<text x="28" y="334" class="ui">04 初见盟友</text>
+<text x="28" y="376" class="ui">05 破损军令</text>
+<rect x="28" y="640" width="202" height="92" rx="26" fill="#FFF8EF"/>
+<text x="52" y="676" class="small">阶段提醒</text>
+<text x="52" y="704" class="tiny">写完第 5 章后建议补下一阶段章纲。</text>
+</g>
+
+<g filter="url(#s)" transform="translate(346 138)">
+<rect width="690" height="774" rx="42" fill="#FFFDF8" stroke="#FFFFFF"/>
+<text x="58" y="70" class="title">第三章 山雨欲来</text>
+<text x="58" y="108" class="small">写作编辑模式 · 纸张视图 · 候选稿不会自动覆盖正文</text>
+<path d="M58 140H632" stroke="#ECE1D3"/>
+<text x="78" y="210" class="body">他第一次意识到，胜利不是天赋，而是一种被迫学会的耐心。</text>
+<text x="78" y="262" class="body">窗外的雨压低了城头的旗，远处的鼓声像是从地底慢慢爬上来。</text>
+<text x="78" y="314" class="body">如果这一局必须输，他至少要知道，是谁把棋盘摆到了他的脚下。</text>
+<text x="78" y="392" class="body">营帐外有人压低声音说话，句尾被雨声切断，只剩下一枚破损军令，</text>
+<text x="78" y="444" class="body">孤零零地躺在泥水里。</text>
+<rect x="58" y="560" width="574" height="88" rx="26" fill="#F1F7FF"/>
+<text x="88" y="596" class="small blue">AI 提醒</text>
+<text x="88" y="624" class="ui">本章伏笔“破损军令”已经出现，建议在第 5 章回收。</text>
+<rect x="58" y="686" width="140" height="44" rx="22" fill="#172235"/><text x="92" y="714" class="small white">追加候选稿</text>
+<rect x="216" y="686" width="140" height="44" rx="22" fill="#FFFFFF" stroke="#FFFFFF"/><text x="254" y="714" class="small blue">润色本段</text>
+</g>
+
+<g filter="url(#s)" transform="translate(1070 138)">
+<rect width="314" height="774" rx="38" fill="#FFFFFF" fill-opacity=".64" stroke="#FFFFFF"/>
+<text x="28" y="50" class="title">候选与检查</text>
+<rect x="28" y="86" width="258" height="128" rx="28" fill="#172235"/>
+<text x="52" y="122" class="small white">候选稿 A</text><text x="52" y="154" class="h2 white">1,246 字</text><text x="52" y="184" class="tiny white" opacity=".72">生成原因：用户要求直接写第二章</text>
+<rect x="52" y="232" width="96" height="36" rx="18" fill="#EAF4FF"/><text x="80" y="255" class="tiny blue">追加</text>
+<rect x="164" y="232" width="96" height="36" rx="18" fill="#FFF3E5"/><text x="192" y="255" class="tiny">替换</text>
+<rect x="28" y="294" width="258" height="110" rx="28" fill="#F7FBFF"/>
+<text x="52" y="330" class="small">一致性检查</text><text x="52" y="362" class="h2">暂无冲突</text><text x="52" y="386" class="tiny">人物状态、时间线已对齐</text>
+<rect x="28" y="430" width="258" height="110" rx="28" fill="#FFF8EF"/>
+<text x="52" y="466" class="small">资料更新</text><text x="52" y="498" class="h2">待作者确认</text><text x="52" y="522" class="tiny">新增人物状态 1，伏笔 1</text>
+<rect x="28" y="638" width="258" height="70" rx="26" fill="#FFFFFF" fill-opacity=".82" stroke="#FFFFFF"/>
+<text x="52" y="680" class="ui">问 AI：检查本章节奏</text>
+</g>
+</svg>

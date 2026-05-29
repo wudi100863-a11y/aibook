@@ -1,0 +1,606 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="3040" height="4336" viewBox="0 0 3040 4336">
+  <defs>
+    <linearGradient id="pageBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f8fafc"/>
+      <stop offset="0.55" stop-color="#f2f6fa"/>
+      <stop offset="1" stop-color="#eef4f8"/>
+    </linearGradient>
+    <linearGradient id="panelBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#f8fbff"/>
+    </linearGradient>
+    <linearGradient id="blue" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0a84ff"/>
+      <stop offset="1" stop-color="#4aa3ff"/>
+    </linearGradient>
+    <filter id="frameShadow" x="-4%" y="-4%" width="108%" height="112%">
+      <feDropShadow dx="0" dy="24" stdDeviation="30" flood-color="#172033" flood-opacity="0.12"/>
+    </filter>
+    <filter id="softShadow" x="-8%" y="-8%" width="116%" height="124%">
+      <feDropShadow dx="0" dy="10" stdDeviation="16" flood-color="#172033" flood-opacity="0.08"/>
+    </filter>
+    <filter id="tinyShadow" x="-12%" y="-12%" width="124%" height="130%">
+      <feDropShadow dx="0" dy="6" stdDeviation="10" flood-color="#172033" flood-opacity="0.08"/>
+    </filter>
+    <style>
+      .canvas { fill: #e8eef5; }
+      .frame { fill: url(#pageBg); stroke: #d7e2ec; stroke-width: 1; filter: url(#frameShadow); }
+      .shell { fill: rgba(255,255,255,0.88); stroke: #dfe7ef; stroke-width: 1; filter: url(#softShadow); }
+      .panel { fill: url(#panelBg); stroke: #dfe7ef; stroke-width: 1; filter: url(#softShadow); }
+      .card { fill: #ffffff; stroke: #e0e7ef; stroke-width: 1; filter: url(#tinyShadow); }
+      .plain { fill: #ffffff; stroke: #e0e7ef; stroke-width: 1; }
+      .subtle { fill: #f5f8fb; stroke: #e0e7ef; stroke-width: 1; }
+      .blueSoft { fill: #eaf4ff; stroke: #c8dfff; stroke-width: 1; }
+      .greenSoft { fill: #edf8f2; stroke: #cde9d9; stroke-width: 1; }
+      .amberSoft { fill: #fff8ea; stroke: #f2ddb2; stroke-width: 1; }
+      .redSoft { fill: #fff4f4; stroke: #ffd4d4; stroke-width: 1; }
+      .blue { fill: url(#blue); }
+      .dark { fill: #172033; }
+      .line { stroke: #dfe7ef; stroke-width: 1; fill: none; }
+      .dash { stroke: #b8cce0; stroke-width: 1.5; stroke-dasharray: 6 8; fill: none; stroke-linecap: round; }
+      .title { font: 800 31px -apple-system, BlinkMacSystemFont, "SF Pro Display", "PingFang SC", "Microsoft YaHei", sans-serif; fill: #111827; }
+      .pageTitle { font: 800 28px -apple-system, BlinkMacSystemFont, "SF Pro Display", "PingFang SC", "Microsoft YaHei", sans-serif; fill: #111827; }
+      .h2 { font: 750 18px -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang SC", "Microsoft YaHei", sans-serif; fill: #172033; }
+      .h3 { font: 700 14px -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang SC", "Microsoft YaHei", sans-serif; fill: #263243; }
+      .body { font: 400 14px -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang SC", "Microsoft YaHei", sans-serif; fill: #526171; }
+      .small { font: 400 12px -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang SC", "Microsoft YaHei", sans-serif; fill: #7a8696; }
+      .tiny { font: 600 10px -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang SC", "Microsoft YaHei", sans-serif; fill: #7a8696; }
+      .label { font: 700 11px -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang SC", "Microsoft YaHei", sans-serif; fill: #6f8196; letter-spacing: 1.2px; }
+      .strong { font: 700 13px -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang SC", "Microsoft YaHei", sans-serif; fill: #263243; }
+      .nav { font: 700 13px -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang SC", "Microsoft YaHei", sans-serif; fill: #526171; }
+      .navActive { font: 700 13px -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang SC", "Microsoft YaHei", sans-serif; fill: #0a84ff; }
+      .white { font: 700 13px -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang SC", "Microsoft YaHei", sans-serif; fill: #ffffff; }
+      .metric { font: 800 30px -apple-system, BlinkMacSystemFont, "SF Pro Display", "PingFang SC", "Microsoft YaHei", sans-serif; fill: #111827; }
+      .metric2 { font: 800 24px -apple-system, BlinkMacSystemFont, "SF Pro Display", "PingFang SC", "Microsoft YaHei", sans-serif; fill: #111827; }
+      .mono { font: 700 12px "SF Mono", ui-monospace, Menlo, Consolas, monospace; fill: #526171; }
+      .icon { fill: none; stroke: #607083; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+      .iconBlue { fill: none; stroke: #0a84ff; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+      .iconWhite { fill: none; stroke: #ffffff; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+    </style>
+  </defs>
+
+  <rect width="3040" height="4336" class="canvas"/>
+  <text x="80" y="72" class="title">AI 小说工具 / Admin 拆分页设计图</text>
+  <text x="82" y="104" class="body">将旧的单页后台拆成独立运营页面：总览、用户项目、AI 运维、Skill 审核、商业化、内容治理、系统设置。</text>
+
+  <!-- Reusable frame shell is drawn per artboard for Figma import. -->
+
+  <!-- 01 Dashboard -->
+  <g id="Admin-Dashboard" transform="translate(80 140)">
+    <rect width="1440" height="1024" rx="30" class="frame"/>
+    <rect x="32" y="32" width="220" height="960" rx="24" fill="#ffffff" stroke="#dfe7ef"/>
+    <rect x="64" y="62" width="40" height="40" rx="12" class="dark"/>
+    <path d="M76 82h18M76 90h24M76 74h22" class="iconWhite"/>
+    <text x="118" y="80" class="h2">墨境 Admin</text>
+    <text x="118" y="101" class="small">运营控制台</text>
+    <rect x="56" y="146" width="164" height="40" rx="14" class="blueSoft"/>
+    <text x="88" y="171" class="navActive">总览</text>
+    <text x="88" y="229" class="nav">用户与项目</text>
+    <text x="88" y="286" class="nav">AI 运维</text>
+    <text x="88" y="343" class="nav">Skill 审核</text>
+    <text x="88" y="400" class="nav">商业化</text>
+    <text x="88" y="457" class="nav">内容治理</text>
+    <text x="88" y="514" class="nav">系统设置</text>
+    <rect x="64" y="884" width="156" height="66" rx="18" fill="#f5f8fb" stroke="#e0e7ef"/>
+    <text x="84" y="914" class="strong">v1.0.8</text>
+    <text x="84" y="936" class="small">管理员在线</text>
+
+    <rect x="284" y="32" width="1124" height="82" rx="24" class="shell"/>
+    <text x="320" y="76" class="pageTitle">运营总览</text>
+    <text x="320" y="100" class="small">今日健康度、待处理事项和关键增长指标。</text>
+    <rect x="1130" y="55" width="92" height="36" rx="14" fill="#ffffff" stroke="#dfe7ef"/>
+    <text x="1158" y="78" class="strong">刷新</text>
+    <rect x="1236" y="55" width="132" height="36" rx="14" class="blue"/>
+    <text x="1270" y="78" class="white">新建公告</text>
+
+    <rect x="284" y="150" width="260" height="136" rx="22" class="card"/>
+    <text x="312" y="188" class="small">用户</text>
+    <text x="312" y="232" class="metric">128</text>
+    <text x="312" y="258" class="small">本周 +18 · 邀请注册</text>
+    <rect x="572" y="150" width="260" height="136" rx="22" class="card"/>
+    <text x="600" y="188" class="small">项目</text>
+    <text x="600" y="232" class="metric">312</text>
+    <text x="600" y="258" class="small">活跃长篇 74 个</text>
+    <rect x="860" y="150" width="260" height="136" rx="22" class="card"/>
+    <text x="888" y="188" class="small">生成字数</text>
+    <text x="888" y="232" class="metric">128.6w</text>
+    <text x="888" y="258" class="small">本月额度消耗</text>
+    <rect x="1148" y="150" width="260" height="136" rx="22" class="card"/>
+    <text x="1176" y="188" class="small">AI 成功率</text>
+    <text x="1176" y="232" class="metric">98.1%</text>
+    <rect x="1176" y="250" width="174" height="8" rx="4" fill="#dbe8f6"/>
+    <rect x="1176" y="250" width="154" height="8" rx="4" fill="#30a46c"/>
+
+    <rect x="284" y="326" width="700" height="284" rx="24" class="panel"/>
+    <text x="320" y="372" class="h2">今日待处理</text>
+    <rect x="320" y="402" width="196" height="142" rx="20" class="amberSoft"/>
+    <text x="348" y="440" class="metric2">7</text>
+    <text x="348" y="470" class="strong">待审核 Skill</text>
+    <text x="348" y="494" class="small">含 2 个高价模板</text>
+    <rect x="540" y="402" width="196" height="142" rx="20" class="redSoft"/>
+    <text x="568" y="440" class="metric2">3</text>
+    <text x="568" y="470" class="strong">卡住 AI 任务</text>
+    <text x="568" y="494" class="small">超过 10 分钟未完成</text>
+    <rect x="760" y="402" width="188" height="142" rx="20" class="blueSoft"/>
+    <text x="788" y="440" class="metric2">12</text>
+    <text x="788" y="470" class="strong">待处理订单</text>
+    <text x="788" y="494" class="small">含 5 个人工标记</text>
+    <path d="M320 566h620" class="line"/>
+    <text x="320" y="586" class="small">建议优先处理：AI 任务恢复 → Skill 审核 → 提现与订单确认</text>
+
+    <rect x="1016" y="326" width="392" height="284" rx="24" class="panel"/>
+    <text x="1052" y="372" class="h2">AI 任务健康</text>
+    <circle cx="1212" cy="474" r="82" fill="#eef5fd" stroke="#d4e6f7" stroke-width="18"/>
+    <path d="M1212 392a82 82 0 1 1 -66 130" fill="none" stroke="#0a84ff" stroke-width="18" stroke-linecap="round"/>
+    <text x="1176" y="482" class="metric2">91%</text>
+    <text x="1072" y="574" class="small">队列正常 · 失败 14 · 过期 3 · 平均等待 8s</text>
+
+    <rect x="284" y="646" width="520" height="300" rx="24" class="panel"/>
+    <text x="320" y="692" class="h2">十章压力观测</text>
+    <rect x="320" y="720" width="438" height="52" rx="16" fill="#ffffff" stroke="#e0e7ef"/>
+    <text x="344" y="751" class="strong">乱世风起黄天戈</text>
+    <text x="606" y="751" class="small">第 7 章 · 卡住 2 步</text>
+    <rect x="320" y="790" width="438" height="52" rx="16" fill="#ffffff" stroke="#e0e7ef"/>
+    <text x="344" y="821" class="strong">星河长夜</text>
+    <text x="606" y="821" class="small">第 3 章 · 候选 4</text>
+    <rect x="320" y="860" width="438" height="52" rx="16" fill="#ffffff" stroke="#e0e7ef"/>
+    <text x="344" y="891" class="strong">北境旧神</text>
+    <text x="606" y="891" class="small">第 1 章 · 待启动</text>
+
+    <rect x="836" y="646" width="572" height="300" rx="24" class="panel"/>
+    <text x="872" y="692" class="h2">运营事件 Timeline</text>
+    <line x1="894" y1="730" x2="894" y2="900" stroke="#d7e3ee" stroke-width="2"/>
+    <circle cx="894" cy="742" r="9" fill="#0a84ff"/>
+    <text x="922" y="748" class="strong">Skill「三方案推进器」进入复审</text>
+    <text x="922" y="772" class="small">创作者：writer@example.com · 价格 ¥19.9</text>
+    <circle cx="894" cy="818" r="9" fill="#30a46c"/>
+    <text x="922" y="824" class="strong">订单 PAY-20260527-041 标记成功</text>
+    <text x="922" y="848" class="small">会员月卡 · 人工确认</text>
+    <circle cx="894" cy="894" r="9" fill="#d84a4a"/>
+    <text x="922" y="900" class="strong">AI 任务 JOB-00821 超时</text>
+    <text x="922" y="924" class="small">draft · deepseek-chat · 已推送重试建议</text>
+  </g>
+
+  <!-- 02 Users and projects -->
+  <g id="Admin-Users-Projects" transform="translate(1600 140)">
+    <rect width="1440" height="1024" rx="30" class="frame"/>
+    <rect x="32" y="32" width="220" height="960" rx="24" fill="#ffffff" stroke="#dfe7ef"/>
+    <text x="64" y="82" class="h2">墨境 Admin</text>
+    <text x="64" y="116" class="small">拆分页导航</text>
+    <text x="88" y="171" class="nav">总览</text>
+    <rect x="56" y="204" width="164" height="40" rx="14" class="blueSoft"/>
+    <text x="88" y="229" class="navActive">用户与项目</text>
+    <text x="88" y="286" class="nav">AI 运维</text>
+    <text x="88" y="343" class="nav">Skill 审核</text>
+    <text x="88" y="400" class="nav">商业化</text>
+    <text x="88" y="457" class="nav">内容治理</text>
+    <text x="88" y="514" class="nav">系统设置</text>
+
+    <rect x="284" y="32" width="1124" height="82" rx="24" class="shell"/>
+    <text x="320" y="76" class="pageTitle">用户与项目</text>
+    <text x="320" y="100" class="small">注册用户、项目活跃度、额度补偿和项目审计入口。</text>
+    <rect x="1058" y="55" width="150" height="36" rx="14" fill="#ffffff" stroke="#dfe7ef"/>
+    <text x="1092" y="78" class="strong">导出用户</text>
+    <rect x="1224" y="55" width="144" height="36" rx="14" class="blue"/>
+    <text x="1258" y="78" class="white">补偿额度</text>
+
+    <rect x="284" y="150" width="1124" height="90" rx="24" class="panel"/>
+    <rect x="320" y="176" width="360" height="38" rx="14" fill="#f5f8fb" stroke="#e0e7ef"/>
+    <path d="M342 188c10-10 28-3 28 11c0 14-18 21-28 11c-9-9-9-13 0-22ZM366 212l15 15" class="icon"/>
+    <text x="394" y="200" class="small">搜索用户名、邮箱、项目名</text>
+    <rect x="704" y="176" width="110" height="38" rx="14" class="blueSoft"/>
+    <text x="734" y="200" class="strong">活跃用户</text>
+    <rect x="828" y="176" width="110" height="38" rx="14" fill="#ffffff" stroke="#e0e7ef"/>
+    <text x="858" y="200" class="small">管理员</text>
+    <rect x="952" y="176" width="110" height="38" rx="14" fill="#ffffff" stroke="#e0e7ef"/>
+    <text x="982" y="200" class="small">低额度</text>
+
+    <rect x="284" y="270" width="724" height="676" rx="24" class="panel"/>
+    <text x="320" y="316" class="h2">用户列表</text>
+    <rect x="320" y="344" width="640" height="44" rx="14" fill="#f5f8fb"/>
+    <text x="344" y="371" class="small">用户</text>
+    <text x="586" y="371" class="small">角色</text>
+    <text x="696" y="371" class="small">额度余额</text>
+    <text x="848" y="371" class="small">操作</text>
+    <rect x="320" y="404" width="640" height="72" rx="18" fill="#ffffff" stroke="#e0e7ef"/>
+    <circle cx="350" cy="440" r="18" fill="#eaf4ff"/>
+    <text x="380" y="434" class="strong">梧笛</text>
+    <text x="380" y="456" class="small">admin@example.com</text>
+    <rect x="586" y="424" width="58" height="28" rx="14" class="blueSoft"/>
+    <text x="606" y="442" class="small">admin</text>
+    <text x="696" y="444" class="strong">220,000 字</text>
+    <rect x="846" y="421" width="78" height="34" rx="13" class="blue"/>
+    <text x="868" y="443" class="white">查看</text>
+    <rect x="320" y="492" width="640" height="72" rx="18" fill="#ffffff" stroke="#e0e7ef"/>
+    <circle cx="350" cy="528" r="18" fill="#edf8f2"/>
+    <text x="380" y="522" class="strong">长夜作者</text>
+    <text x="380" y="544" class="small">writer@example.com</text>
+    <rect x="586" y="512" width="58" height="28" rx="14" fill="#f5f8fb" stroke="#e0e7ef"/>
+    <text x="606" y="530" class="small">user</text>
+    <text x="696" y="532" class="strong">18,400 字</text>
+    <rect x="846" y="509" width="78" height="34" rx="13" fill="#ffffff" stroke="#dfe7ef"/>
+    <text x="868" y="531" class="small">补偿</text>
+    <rect x="320" y="580" width="640" height="72" rx="18" class="redSoft"/>
+    <circle cx="350" cy="616" r="18" fill="#ffffff"/>
+    <text x="380" y="610" class="strong">低额度用户</text>
+    <text x="380" y="632" class="small">guest@example.com</text>
+    <text x="696" y="620" class="strong">600 字</text>
+    <rect x="846" y="597" width="78" height="34" rx="13" fill="#ffffff" stroke="#ffd4d4"/>
+    <text x="868" y="619" class="small">处理</text>
+
+    <rect x="1032" y="270" width="376" height="676" rx="24" class="panel"/>
+    <text x="1068" y="316" class="h2">项目侧栏详情</text>
+    <text x="1068" y="346" class="small">点击用户或项目后在右侧打开。</text>
+    <rect x="1068" y="382" width="304" height="116" rx="20" class="blueSoft"/>
+    <text x="1094" y="420" class="h3">乱世风起黄天戈</text>
+    <text x="1094" y="446" class="small">admin@example.com · 15,170 字</text>
+    <rect x="1094" y="464" width="210" height="8" rx="4" fill="#d9e8f7"/>
+    <rect x="1094" y="464" width="142" height="8" rx="4" fill="#0a84ff"/>
+    <rect x="1068" y="526" width="304" height="92" rx="18" fill="#ffffff" stroke="#e0e7ef"/>
+    <text x="1094" y="558" class="strong">最近活动</text>
+    <text x="1094" y="582" class="small">生成候选稿 3 次 · 更新资料 7 条</text>
+    <rect x="1068" y="642" width="304" height="156" rx="18" fill="#ffffff" stroke="#e0e7ef"/>
+    <text x="1094" y="676" class="strong">额度补偿抽屉</text>
+    <rect x="1094" y="700" width="246" height="36" rx="13" fill="#f5f8fb" stroke="#e0e7ef"/>
+    <text x="1114" y="723" class="small">补偿字数：10000</text>
+    <rect x="1094" y="748" width="118" height="36" rx="14" class="blue"/>
+    <text x="1126" y="771" class="white">确认补偿</text>
+    <rect x="1224" y="748" width="116" height="36" rx="14" fill="#ffffff" stroke="#dfe7ef"/>
+    <text x="1260" y="771" class="small">取消</text>
+  </g>
+
+  <!-- 03 AI Ops -->
+  <g id="Admin-AI-Ops" transform="translate(80 1224)">
+    <rect width="1440" height="1024" rx="30" class="frame"/>
+    <rect x="32" y="32" width="220" height="960" rx="24" fill="#ffffff" stroke="#dfe7ef"/>
+    <text x="64" y="82" class="h2">墨境 Admin</text>
+    <text x="88" y="171" class="nav">总览</text>
+    <text x="88" y="229" class="nav">用户与项目</text>
+    <rect x="56" y="261" width="164" height="40" rx="14" class="blueSoft"/>
+    <text x="88" y="286" class="navActive">AI 运维</text>
+    <text x="88" y="343" class="nav">Skill 审核</text>
+    <text x="88" y="400" class="nav">商业化</text>
+    <text x="88" y="457" class="nav">内容治理</text>
+    <text x="88" y="514" class="nav">系统设置</text>
+    <rect x="284" y="32" width="1124" height="82" rx="24" class="shell"/>
+    <text x="320" y="76" class="pageTitle">AI 运维</text>
+    <text x="320" y="100" class="small">模型配置、调用日志、失败任务和队列健康。</text>
+    <rect x="1190" y="55" width="178" height="36" rx="14" class="blue"/>
+    <text x="1232" y="78" class="white">新增模型配置</text>
+
+    <rect x="284" y="150" width="500" height="330" rx="24" class="panel"/>
+    <text x="320" y="196" class="h2">模型配置</text>
+    <rect x="320" y="224" width="414" height="70" rx="18" class="blueSoft"/>
+    <text x="346" y="254" class="strong">五猫 OpenAI 兼容接口</text>
+    <text x="346" y="276" class="small">deepseek-chat · general / draft / check · 启用</text>
+    <rect x="320" y="310" width="414" height="70" rx="18" fill="#ffffff" stroke="#e0e7ef"/>
+    <text x="346" y="340" class="strong">备用模型</text>
+    <text x="346" y="362" class="small">gpt-compatible · plan · 停用</text>
+    <rect x="320" y="404" width="162" height="38" rx="14" fill="#ffffff" stroke="#dfe7ef"/>
+    <text x="344" y="428" class="strong">测试连接</text>
+    <rect x="494" y="404" width="156" height="38" rx="14" class="blue"/>
+    <text x="532" y="428" class="white">保存配置</text>
+
+    <rect x="816" y="150" width="592" height="330" rx="24" class="panel"/>
+    <text x="852" y="196" class="h2">队列健康</text>
+    <rect x="852" y="226" width="156" height="108" rx="20" class="greenSoft"/>
+    <text x="880" y="266" class="metric2">91%</text>
+    <text x="880" y="296" class="small">任务成功率</text>
+    <rect x="1028" y="226" width="156" height="108" rx="20" class="amberSoft"/>
+    <text x="1056" y="266" class="metric2">8s</text>
+    <text x="1056" y="296" class="small">平均等待</text>
+    <rect x="1204" y="226" width="156" height="108" rx="20" class="redSoft"/>
+    <text x="1232" y="266" class="metric2">3</text>
+    <text x="1232" y="296" class="small">卡住任务</text>
+    <rect x="852" y="374" width="470" height="54" rx="18" fill="#ffffff" stroke="#e0e7ef"/>
+    <text x="878" y="407" class="strong">JOB-00821 · draft · 超时 11m</text>
+    <rect x="1228" y="384" width="72" height="34" rx="13" class="blue"/>
+    <text x="1250" y="406" class="white">重试</text>
+
+    <rect x="284" y="520" width="1124" height="426" rx="24" class="panel"/>
+    <text x="320" y="566" class="h2">AI 调用日志</text>
+    <rect x="320" y="594" width="1038" height="44" rx="14" fill="#f5f8fb"/>
+    <text x="344" y="622" class="small">任务</text>
+    <text x="496" y="622" class="small">模型</text>
+    <text x="694" y="622" class="small">状态</text>
+    <text x="834" y="622" class="small">Tokens</text>
+    <text x="1002" y="622" class="small">错误信息</text>
+    <rect x="320" y="654" width="1038" height="58" rx="16" fill="#ffffff" stroke="#e0e7ef"/>
+    <text x="344" y="689" class="strong">draft</text>
+    <text x="496" y="689" class="small">deepseek-chat</text>
+    <rect x="694" y="672" width="62" height="28" rx="14" class="greenSoft"/>
+    <text x="716" y="690" class="small">成功</text>
+    <text x="834" y="689" class="small">2,148</text>
+    <text x="1002" y="689" class="small">ok</text>
+    <rect x="320" y="730" width="1038" height="58" rx="16" class="redSoft"/>
+    <text x="344" y="765" class="strong">check</text>
+    <text x="496" y="765" class="small">未配置</text>
+    <rect x="694" y="748" width="62" height="28" rx="14" fill="#ffffff" stroke="#ffd4d4"/>
+    <text x="716" y="766" class="small">失败</text>
+    <text x="834" y="765" class="small">0</text>
+    <text x="1002" y="765" class="small">timeout · 建议检查模型用途</text>
+    <rect x="320" y="806" width="1038" height="58" rx="16" fill="#ffffff" stroke="#e0e7ef"/>
+    <text x="344" y="841" class="strong">plan</text>
+    <text x="496" y="841" class="small">gpt-compatible</text>
+    <rect x="694" y="824" width="62" height="28" rx="14" class="greenSoft"/>
+    <text x="716" y="842" class="small">成功</text>
+    <text x="834" y="841" class="small">1,504</text>
+    <text x="1002" y="841" class="small">ok</text>
+  </g>
+
+  <!-- 04 Skill review -->
+  <g id="Admin-Skill-Review" transform="translate(1600 1224)">
+    <rect width="1440" height="1024" rx="30" class="frame"/>
+    <rect x="32" y="32" width="220" height="960" rx="24" fill="#ffffff" stroke="#dfe7ef"/>
+    <text x="64" y="82" class="h2">墨境 Admin</text>
+    <text x="88" y="171" class="nav">总览</text>
+    <text x="88" y="229" class="nav">用户与项目</text>
+    <text x="88" y="286" class="nav">AI 运维</text>
+    <rect x="56" y="318" width="164" height="40" rx="14" class="blueSoft"/>
+    <text x="88" y="343" class="navActive">Skill 审核</text>
+    <text x="88" y="400" class="nav">商业化</text>
+    <text x="88" y="457" class="nav">内容治理</text>
+    <text x="88" y="514" class="nav">系统设置</text>
+
+    <rect x="284" y="32" width="1124" height="82" rx="24" class="shell"/>
+    <text x="320" y="76" class="pageTitle">Skill 审核与定价</text>
+    <text x="320" y="100" class="small">审核状态、发布状态、官方推荐、价格和创作者分成。</text>
+    <rect x="1228" y="55" width="140" height="36" rx="14" class="blue"/>
+    <text x="1264" y="78" class="white">发布官方 Skill</text>
+
+    <rect x="284" y="150" width="724" height="796" rx="24" class="panel"/>
+    <text x="320" y="196" class="h2">审核队列</text>
+    <rect x="320" y="224" width="638" height="44" rx="14" fill="#f5f8fb"/>
+    <text x="344" y="251" class="small">Skill</text>
+    <text x="650" y="251" class="small">状态</text>
+    <text x="790" y="251" class="small">价格</text>
+    <rect x="320" y="286" width="638" height="96" rx="18" class="amberSoft"/>
+    <text x="344" y="322" class="strong">三方案推进器</text>
+    <text x="344" y="346" class="small">卡文时输出互斥推进方案 · writer@example.com</text>
+    <rect x="650" y="314" width="92" height="30" rx="15" fill="#ffffff" stroke="#f2ddb2"/>
+    <text x="674" y="334" class="small">待复审</text>
+    <text x="790" y="334" class="strong">¥19.9</text>
+    <rect x="320" y="402" width="638" height="96" rx="18" fill="#ffffff" stroke="#e0e7ef"/>
+    <text x="344" y="438" class="strong">世界观整理</text>
+    <text x="344" y="462" class="small">抽取设定并同步资料库 · 官方</text>
+    <rect x="650" y="430" width="92" height="30" rx="15" class="greenSoft"/>
+    <text x="674" y="450" class="small">已通过</text>
+    <text x="790" y="450" class="strong">免费</text>
+    <rect x="320" y="518" width="638" height="96" rx="18" class="redSoft"/>
+    <text x="344" y="554" class="strong">标题党生成器</text>
+    <text x="344" y="578" class="small">描述不完整，输出不可控 · creator@example.com</text>
+    <rect x="650" y="546" width="92" height="30" rx="15" fill="#ffffff" stroke="#ffd4d4"/>
+    <text x="674" y="566" class="small">需修改</text>
+    <text x="790" y="566" class="strong">¥9.9</text>
+
+    <rect x="1032" y="150" width="376" height="796" rx="24" class="panel"/>
+    <text x="1068" y="196" class="h2">审核详情抽屉</text>
+    <rect x="1068" y="226" width="304" height="92" rx="18" class="blueSoft"/>
+    <text x="1094" y="260" class="strong">三方案推进器</text>
+    <text x="1094" y="284" class="small">pending_review · draft</text>
+    <text x="1068" y="356" class="label">PROMPT 摘要</text>
+    <rect x="1068" y="380" width="304" height="150" rx="18" fill="#ffffff" stroke="#e0e7ef"/>
+    <text x="1094" y="414" class="small">根据当前章节目标，输出三个互斥方案。</text>
+    <text x="1094" y="438" class="small">必须引用资料库与伏笔，不直接写正文。</text>
+    <text x="1094" y="462" class="small">输出：方案差异、风险、推荐方案。</text>
+    <text x="1068" y="568" class="label">定价与分成</text>
+    <rect x="1068" y="592" width="140" height="42" rx="14" fill="#f5f8fb" stroke="#e0e7ef"/>
+    <text x="1090" y="619" class="small">价格分：1990</text>
+    <rect x="1220" y="592" width="152" height="42" rx="14" fill="#f5f8fb" stroke="#e0e7ef"/>
+    <text x="1242" y="619" class="small">分成：70%</text>
+    <rect x="1068" y="672" width="140" height="40" rx="14" class="blue"/>
+    <text x="1108" y="697" class="white">通过</text>
+    <rect x="1220" y="672" width="152" height="40" rx="14" class="redSoft"/>
+    <text x="1266" y="697" class="strong">驳回</text>
+    <rect x="1068" y="736" width="304" height="110" rx="18" fill="#f5f8fb" stroke="#e0e7ef"/>
+    <text x="1094" y="770" class="strong">审核备注</text>
+    <text x="1094" y="796" class="small">需要补充适用边界，避免直接覆盖正文。</text>
+  </g>
+
+  <!-- 05 Commerce -->
+  <g id="Admin-Commerce" transform="translate(80 2308)">
+    <rect width="1440" height="1024" rx="30" class="frame"/>
+    <rect x="32" y="32" width="220" height="960" rx="24" fill="#ffffff" stroke="#dfe7ef"/>
+    <text x="64" y="82" class="h2">墨境 Admin</text>
+    <text x="88" y="171" class="nav">总览</text>
+    <text x="88" y="229" class="nav">用户与项目</text>
+    <text x="88" y="286" class="nav">AI 运维</text>
+    <text x="88" y="343" class="nav">Skill 审核</text>
+    <rect x="56" y="375" width="164" height="40" rx="14" class="blueSoft"/>
+    <text x="88" y="400" class="navActive">商业化</text>
+    <text x="88" y="457" class="nav">内容治理</text>
+    <text x="88" y="514" class="nav">系统设置</text>
+
+    <rect x="284" y="32" width="1124" height="82" rx="24" class="shell"/>
+    <text x="320" y="76" class="pageTitle">商业化与额度</text>
+    <text x="320" y="100" class="small">会员套餐、额度包、支付订单、提现申请和人工补偿。</text>
+    <rect x="1224" y="55" width="144" height="36" rx="14" class="blue"/>
+    <text x="1258" y="78" class="white">新增套餐</text>
+
+    <rect x="284" y="150" width="520" height="260" rx="24" class="panel"/>
+    <text x="320" y="196" class="h2">额度设置</text>
+    <rect x="320" y="226" width="200" height="72" rx="18" class="blueSoft"/>
+    <text x="346" y="258" class="strong">免费额度 / 月</text>
+    <text x="346" y="282" class="metric2">10,000 字</text>
+    <rect x="540" y="226" width="200" height="72" rx="18" fill="#ffffff" stroke="#e0e7ef"/>
+    <text x="566" y="258" class="strong">透支上限</text>
+    <text x="566" y="282" class="metric2">3,000 字</text>
+    <rect x="320" y="326" width="132" height="40" rx="14" class="blue"/>
+    <text x="356" y="351" class="white">保存设置</text>
+    <rect x="466" y="326" width="138" height="40" rx="14" fill="#ffffff" stroke="#dfe7ef"/>
+    <text x="498" y="351" class="strong">启用免费额度</text>
+
+    <rect x="836" y="150" width="572" height="260" rx="24" class="panel"/>
+    <text x="872" y="196" class="h2">套餐卡片</text>
+    <rect x="872" y="226" width="156" height="130" rx="20" class="blueSoft"/>
+    <text x="898" y="260" class="strong">月度会员</text>
+    <text x="898" y="294" class="metric2">¥29</text>
+    <text x="898" y="326" class="small">200,000 字 / 30 天</text>
+    <rect x="1048" y="226" width="156" height="130" rx="20" fill="#ffffff" stroke="#e0e7ef"/>
+    <text x="1074" y="260" class="strong">额度包</text>
+    <text x="1074" y="294" class="metric2">¥9.9</text>
+    <text x="1074" y="326" class="small">50,000 字</text>
+    <rect x="1224" y="226" width="138" height="130" rx="20" fill="#ffffff" stroke="#e0e7ef"/>
+    <text x="1250" y="260" class="strong">年度会员</text>
+    <text x="1250" y="294" class="metric2">¥199</text>
+    <text x="1250" y="326" class="small">推荐 · 启用</text>
+
+    <rect x="284" y="450" width="560" height="496" rx="24" class="panel"/>
+    <text x="320" y="496" class="h2">支付订单</text>
+    <rect x="320" y="526" width="474" height="48" rx="15" fill="#f5f8fb"/>
+    <text x="344" y="556" class="small">订单 / 用户</text>
+    <text x="600" y="556" class="small">状态</text>
+    <text x="702" y="556" class="small">操作</text>
+    <rect x="320" y="592" width="474" height="64" rx="17" fill="#ffffff" stroke="#e0e7ef"/>
+    <text x="344" y="618" class="strong">PAY-20260527-041</text>
+    <text x="344" y="640" class="small">writer@example.com · 微信</text>
+    <rect x="600" y="610" width="58" height="28" rx="14" class="amberSoft"/>
+    <text x="616" y="628" class="small">待付</text>
+    <rect x="700" y="608" width="72" height="32" rx="13" class="blue"/>
+    <text x="722" y="629" class="white">标记</text>
+    <rect x="320" y="674" width="474" height="64" rx="17" fill="#ffffff" stroke="#e0e7ef"/>
+    <text x="344" y="700" class="strong">PAY-20260527-039</text>
+    <text x="344" y="722" class="small">guest@example.com · 支付宝</text>
+    <rect x="600" y="692" width="58" height="28" rx="14" class="greenSoft"/>
+    <text x="616" y="710" class="small">已付</text>
+
+    <rect x="876" y="450" width="532" height="496" rx="24" class="panel"/>
+    <text x="912" y="496" class="h2">提现申请</text>
+    <rect x="912" y="526" width="446" height="86" rx="18" class="amberSoft"/>
+    <text x="938" y="558" class="strong">creator@example.com</text>
+    <text x="938" y="582" class="small">¥268.00 · 支付宝 · pending</text>
+    <rect x="1160" y="548" width="70" height="32" rx="13" fill="#ffffff" stroke="#f2ddb2"/>
+    <text x="1178" y="569" class="small">处理中</text>
+    <rect x="1242" y="548" width="70" height="32" rx="13" class="blue"/>
+    <text x="1260" y="569" class="white">打款</text>
+    <rect x="912" y="634" width="446" height="86" rx="18" fill="#ffffff" stroke="#e0e7ef"/>
+    <text x="938" y="666" class="strong">skill-master@example.com</text>
+    <text x="938" y="690" class="small">¥81.20 · 微信 · processing</text>
+    <rect x="1242" y="656" width="70" height="32" rx="13" class="blue"/>
+    <text x="1260" y="677" class="white">打款</text>
+    <rect x="912" y="752" width="446" height="114" rx="18" fill="#f5f8fb" stroke="#e0e7ef"/>
+    <text x="938" y="786" class="strong">人工补偿面板</text>
+    <text x="938" y="812" class="small">选择用户后从用户详情抽屉发起，写入 QuotaLedger。</text>
+  </g>
+
+  <!-- 06 Governance -->
+  <g id="Admin-Governance" transform="translate(1600 2308)">
+    <rect width="1440" height="1024" rx="30" class="frame"/>
+    <rect x="32" y="32" width="220" height="960" rx="24" fill="#ffffff" stroke="#dfe7ef"/>
+    <text x="64" y="82" class="h2">墨境 Admin</text>
+    <text x="88" y="171" class="nav">总览</text>
+    <text x="88" y="229" class="nav">用户与项目</text>
+    <text x="88" y="286" class="nav">AI 运维</text>
+    <text x="88" y="343" class="nav">Skill 审核</text>
+    <text x="88" y="400" class="nav">商业化</text>
+    <rect x="56" y="432" width="164" height="40" rx="14" class="blueSoft"/>
+    <text x="88" y="457" class="navActive">内容治理</text>
+    <text x="88" y="514" class="nav">系统设置</text>
+
+    <rect x="284" y="32" width="1124" height="82" rx="24" class="shell"/>
+    <text x="320" y="76" class="pageTitle">内容治理与公告</text>
+    <text x="320" y="100" class="small">公告发布、项目审计、内容处理记录和风险提示。</text>
+    <rect x="1234" y="55" width="134" height="36" rx="14" class="blue"/>
+    <text x="1266" y="78" class="white">发布公告</text>
+
+    <rect x="284" y="150" width="500" height="796" rx="24" class="panel"/>
+    <text x="320" y="196" class="h2">公告编辑</text>
+    <rect x="320" y="228" width="414" height="42" rx="14" fill="#f5f8fb" stroke="#e0e7ef"/>
+    <text x="344" y="255" class="small">公告标题：系统维护与模型升级</text>
+    <rect x="320" y="288" width="414" height="188" rx="18" fill="#ffffff" stroke="#e0e7ef"/>
+    <text x="344" y="324" class="small">5 月 27 日 02:00-03:00 进行模型网关维护。</text>
+    <text x="344" y="350" class="small">期间 AI 生成可能延迟，正文编辑不受影响。</text>
+    <rect x="320" y="504" width="110" height="38" rx="14" class="blue"/>
+    <text x="352" y="528" class="white">发布</text>
+    <rect x="444" y="504" width="110" height="38" rx="14" fill="#ffffff" stroke="#dfe7ef"/>
+    <text x="476" y="528" class="strong">草稿</text>
+    <text x="320" y="594" class="h2">公告列表</text>
+    <rect x="320" y="624" width="414" height="66" rx="18" class="blueSoft"/>
+    <text x="344" y="652" class="strong">系统维护与模型升级</text>
+    <text x="344" y="674" class="small">已发布 · 2026-05-27</text>
+    <rect x="320" y="708" width="414" height="66" rx="18" fill="#ffffff" stroke="#e0e7ef"/>
+    <text x="344" y="736" class="strong">Skill 商城审核规则更新</text>
+    <text x="344" y="758" class="small">草稿 · 待发布</text>
+
+    <rect x="816" y="150" width="592" height="796" rx="24" class="panel"/>
+    <text x="852" y="196" class="h2">审计记录</text>
+    <rect x="852" y="226" width="506" height="44" rx="14" fill="#f5f8fb"/>
+    <text x="876" y="254" class="small">对象</text>
+    <text x="1058" y="254" class="small">动作</text>
+    <text x="1208" y="254" class="small">管理员</text>
+    <rect x="852" y="288" width="506" height="70" rx="18" fill="#ffffff" stroke="#e0e7ef"/>
+    <text x="876" y="318" class="strong">乱世风起黄天戈</text>
+    <text x="876" y="340" class="small">NovelProject #12</text>
+    <rect x="1058" y="306" width="82" height="30" rx="15" class="amberSoft"/>
+    <text x="1080" y="326" class="small">标记复查</text>
+    <text x="1208" y="326" class="small">梧笛</text>
+    <rect x="852" y="378" width="506" height="70" rx="18" class="redSoft"/>
+    <text x="876" y="408" class="strong">标题党生成器</text>
+    <text x="876" y="430" class="small">AiSkill #31</text>
+    <rect x="1058" y="396" width="82" height="30" rx="15" fill="#ffffff" stroke="#ffd4d4"/>
+    <text x="1080" y="416" class="small">驳回</text>
+    <text x="1208" y="416" class="small">梧笛</text>
+    <rect x="852" y="486" width="506" height="154" rx="20" fill="#f5f8fb" stroke="#e0e7ef"/>
+    <text x="878" y="522" class="h3">项目审计抽屉</text>
+    <rect x="878" y="548" width="212" height="38" rx="13" fill="#ffffff" stroke="#dfe7ef"/>
+    <text x="900" y="572" class="small">动作：require_revision</text>
+    <rect x="1104" y="548" width="206" height="38" rx="13" fill="#ffffff" stroke="#dfe7ef"/>
+    <text x="1126" y="572" class="small">原因：敏感设定需复查</text>
+    <rect x="878" y="600" width="112" height="34" rx="13" class="blue"/>
+    <text x="908" y="622" class="white">提交记录</text>
+  </g>
+
+  <!-- 07 Settings and invites -->
+  <g id="Admin-Settings" transform="translate(80 3392)">
+    <rect width="1440" height="864" rx="30" class="frame"/>
+    <rect x="32" y="32" width="220" height="800" rx="24" fill="#ffffff" stroke="#dfe7ef"/>
+    <text x="64" y="82" class="h2">墨境 Admin</text>
+    <text x="88" y="171" class="nav">总览</text>
+    <text x="88" y="229" class="nav">用户与项目</text>
+    <text x="88" y="286" class="nav">AI 运维</text>
+    <text x="88" y="343" class="nav">Skill 审核</text>
+    <text x="88" y="400" class="nav">商业化</text>
+    <text x="88" y="457" class="nav">内容治理</text>
+    <rect x="56" y="489" width="164" height="40" rx="14" class="blueSoft"/>
+    <text x="88" y="514" class="navActive">系统设置</text>
+
+    <rect x="284" y="32" width="1124" height="82" rx="24" class="shell"/>
+    <text x="320" y="76" class="pageTitle">系统设置与邀请制</text>
+    <text x="320" y="100" class="small">邀请码、环境安全、后台权限和发布前检查项。</text>
+
+    <rect x="284" y="150" width="520" height="620" rx="24" class="panel"/>
+    <text x="320" y="196" class="h2">邀请码管理</text>
+    <rect x="320" y="226" width="288" height="42" rx="14" fill="#f5f8fb" stroke="#e0e7ef"/>
+    <text x="344" y="253" class="small">标签：五月作者内测</text>
+    <rect x="620" y="226" width="130" height="42" rx="14" class="blue"/>
+    <text x="654" y="253" class="white">生成邀请码</text>
+    <rect x="320" y="298" width="430" height="58" rx="17" class="blueSoft"/>
+    <text x="344" y="324" class="mono">WUDI-NEICE</text>
+    <text x="622" y="324" class="small">可用</text>
+    <text x="344" y="342" class="small">创建者：梧笛 · 永不过期</text>
+    <rect x="320" y="374" width="430" height="58" rx="17" fill="#ffffff" stroke="#e0e7ef"/>
+    <text x="344" y="400" class="mono">MAY-WRITER-07</text>
+    <text x="622" y="400" class="small">已用</text>
+    <text x="344" y="418" class="small">使用者：writer@example.com</text>
+    <rect x="320" y="470" width="430" height="142" rx="20" class="amberSoft"/>
+    <text x="346" y="506" class="h3">安全提示</text>
+    <text x="346" y="532" class="small">正式部署前隐藏默认管理员登录提示。</text>
+    <text x="346" y="558" class="small">邀请码生成后支持过期时间与启停状态。</text>
+
+    <rect x="836" y="150" width="572" height="620" rx="24" class="panel"/>
+    <text x="872" y="196" class="h2">系统配置检查</text>
+    <rect x="872" y="232" width="506" height="70" rx="18" class="greenSoft"/>
+    <text x="900" y="264" class="strong">API Key 服务端保存</text>
+    <text x="900" y="286" class="small">模型配置成功后清空本地输入框。</text>
+    <rect x="872" y="320" width="506" height="70" rx="18" class="amberSoft"/>
+    <text x="900" y="352" class="strong">默认管理员提示</text>
+    <text x="900" y="374" class="small">生产环境必须移除或折叠到开发模式。</text>
+    <rect x="872" y="408" width="506" height="70" rx="18" fill="#ffffff" stroke="#e0e7ef"/>
+    <text x="900" y="440" class="strong">后台权限</text>
+    <text x="900" y="462" class="small">仅 role=admin 可访问，403 页面保持轻提示。</text>
+    <rect x="872" y="522" width="506" height="112" rx="20" fill="#f5f8fb" stroke="#e0e7ef"/>
+    <text x="900" y="558" class="h3">拆分后的导航建议</text>
+    <text x="900" y="584" class="small">左侧保持固定模块；列表详情走右侧抽屉。</text>
+    <text x="900" y="610" class="small">高影响操作使用确认弹窗，不在表格行直接执行。</text>
+  </g>
+</svg>

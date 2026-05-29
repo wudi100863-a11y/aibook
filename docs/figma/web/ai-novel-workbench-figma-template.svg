@@ -1,0 +1,203 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1160" viewBox="0 0 1600 1160">
+  <defs>
+    <linearGradient id="canvasBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f7f8fb"/>
+      <stop offset="0.55" stop-color="#f2f4f7"/>
+      <stop offset="1" stop-color="#eef3f4"/>
+    </linearGradient>
+    <filter id="panelShadow" x="-6%" y="-6%" width="112%" height="112%">
+      <feDropShadow dx="0" dy="18" stdDeviation="24" flood-color="#1d2b3a" flood-opacity="0.10"/>
+    </filter>
+    <filter id="softShadow" x="-8%" y="-8%" width="116%" height="116%">
+      <feDropShadow dx="0" dy="8" stdDeviation="14" flood-color="#1d2b3a" flood-opacity="0.08"/>
+    </filter>
+    <filter id="bubbleShadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="5" stdDeviation="8" flood-color="#1d2b3a" flood-opacity="0.08"/>
+    </filter>
+    <style>
+      .font { font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "PingFang SC", "Microsoft YaHei", sans-serif; }
+      .title { font: 700 34px -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", sans-serif; fill: #171a1f; }
+      .subtitle { font: 400 15px -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", sans-serif; fill: #747b86; }
+      .label { font: 700 11px -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", sans-serif; letter-spacing: 1.4px; fill: #8a929d; }
+      .label-dark { font: 700 11px -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", sans-serif; letter-spacing: 1.4px; fill: #4b5663; }
+      .h1 { font: 700 20px -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", sans-serif; fill: #171a1f; }
+      .h2 { font: 700 16px -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", sans-serif; fill: #171a1f; }
+      .body { font: 400 14px -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", sans-serif; fill: #374151; }
+      .body-muted { font: 400 13px -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", sans-serif; fill: #747b86; }
+      .small { font: 400 12px -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", sans-serif; fill: #747b86; }
+      .small-strong { font: 700 12px -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", sans-serif; fill: #374151; }
+      .white-text { font: 600 13px -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", sans-serif; fill: #ffffff; }
+      .panel { fill: rgba(255,255,255,0.86); stroke: #dfe4ea; stroke-width: 1; filter: url(#panelShadow); }
+      .subpanel { fill: rgba(255,255,255,0.74); stroke: #e1e6ed; stroke-width: 1; }
+      .card { fill: #ffffff; stroke: #e1e6ed; stroke-width: 1; filter: url(#softShadow); }
+      .hairline { stroke: #e1e6ed; stroke-width: 1; }
+      .accent { fill: #0a84ff; }
+      .accent-soft { fill: #e7f1ff; }
+      .success { fill: #30a46c; }
+      .danger { fill: #d84a4a; }
+      .muted-fill { fill: #f3f5f8; }
+      .pill { fill: #f6f8fb; stroke: #e1e6ed; stroke-width: 1; }
+      .icon-line { fill: none; stroke: #6b7280; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+      .icon-line-white { fill: none; stroke: #ffffff; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+    </style>
+  </defs>
+
+  <rect width="1600" height="1160" fill="url(#canvasBg)"/>
+  <circle cx="1340" cy="140" r="260" fill="#0a84ff" opacity="0.05"/>
+  <circle cx="230" cy="1010" r="340" fill="#30a46c" opacity="0.045"/>
+
+  <text x="80" y="72" class="title">AI 小说工具工作台 / Apple-like Figma Redesign</text>
+  <text x="82" y="104" class="subtitle">6 个组件区：Topbar、Knowledge Sidebar、AI Chat、Chapter Inspector、Candidate Panel、Chapter Editor。浅色、克制、气泡式创作体验。</text>
+
+  <rect x="80" y="136" width="1440" height="1024" rx="22" class="panel"/>
+  <rect x="80" y="136" width="1440" height="1024" rx="22" fill="#ffffff" opacity="0.52"/>
+
+  <!-- Topbar -->
+  <rect x="100" y="156" width="1400" height="70" rx="16" fill="#ffffff" stroke="#e1e6ed" filter="url(#softShadow)"/>
+  <rect x="124" y="171" width="40" height="40" rx="12" fill="#171a1f"/>
+  <path d="M136 193c7-6 15-6 22 0v7c-7-6-15-6-22 0v-7Z" fill="#ffffff"/>
+  <path d="M136 182c7-6 15-6 22 0v7c-7-6-15-6-22 0v-7Z" fill="#9cc7ff"/>
+  <text x="178" y="184" class="h2">长篇小说 AI 工作台</text>
+  <text x="178" y="205" class="small">《乱世风起黄天戈》 · 第一卷 · 雨夜起兵</text>
+  <rect x="612" y="169" width="240" height="44" rx="14" fill="#f3f5f8" stroke="#e1e6ed"/>
+  <rect x="618" y="175" width="112" height="32" rx="10" fill="#ffffff" filter="url(#bubbleShadow)"/>
+  <text x="650" y="196" class="small-strong">AI 创作</text>
+  <text x="760" y="196" class="small">写作编辑</text>
+  <rect x="1008" y="172" width="174" height="38" rx="19" class="accent-soft"/>
+  <circle cx="1030" cy="191" r="5" class="success"/>
+  <text x="1044" y="196" class="small-strong">AI 正在读取上下文</text>
+  <rect x="1198" y="172" width="76" height="38" rx="12" class="pill"/>
+  <text x="1223" y="196" class="small-strong">后台</text>
+  <rect x="1290" y="172" width="154" height="38" rx="19" class="pill"/>
+  <circle cx="1312" cy="191" r="12" fill="#dce8ff"/>
+  <text x="1334" y="196" class="small-strong">无界 / 作者</text>
+  <rect x="1456" y="175" width="32" height="32" rx="10" fill="#f3f5f8" stroke="#e1e6ed"/>
+  <path d="M1466 185l12 12M1478 185l-12 12" class="icon-line"/>
+  <text x="112" y="248" class="label-dark">TOPBAR</text>
+
+  <!-- Layout columns -->
+  <rect x="100" y="266" width="292" height="850" rx="18" fill="#f8fafc" stroke="#e1e6ed"/>
+  <rect x="408" y="266" width="664" height="850" rx="18" fill="#f8fafc" stroke="#e1e6ed"/>
+  <rect x="1088" y="266" width="412" height="850" rx="18" fill="#f8fafc" stroke="#e1e6ed"/>
+
+  <!-- Knowledge Sidebar -->
+  <text x="124" y="300" class="label-dark">KNOWLEDGE SIDEBAR</text>
+  <text x="124" y="330" class="h1">资料库</text>
+  <text x="124" y="352" class="small">结构化记忆服务当前章节</text>
+  <rect x="336" y="306" width="36" height="36" rx="12" fill="#ffffff" stroke="#e1e6ed"/>
+  <path d="M354 316v16M346 324h16" class="icon-line"/>
+  <rect x="124" y="378" width="244" height="76" rx="14" class="card"/>
+  <text x="144" y="407" class="small">全书进度</text>
+  <text x="144" y="433" class="h2">15,170 / 1,000,000 字</text>
+  <rect x="144" y="438" width="184" height="6" rx="3" fill="#e7ebf0"/>
+  <rect x="144" y="438" width="46" height="6" rx="3" class="accent"/>
+  <text x="334" y="443" class="small">2%</text>
+  <rect x="124" y="472" width="244" height="44" rx="14" fill="#ffffff" stroke="#e1e6ed"/>
+  <path d="M144 494a8 8 0 1 0 16 0a8 8 0 1 0 -16 0M157 500l8 8" class="icon-line"/>
+  <text x="178" y="499" class="small">搜索人物、伏笔、设定</text>
+  <text x="124" y="558" class="label">资料分组</text>
+  <rect x="124" y="578" width="244" height="48" rx="14" fill="#ffffff" stroke="#c9dfff" filter="url(#softShadow)"/>
+  <text x="146" y="608" class="body">写作圣经</text>
+  <rect x="326" y="590" width="24" height="24" rx="12" class="accent-soft"/>
+  <text x="334" y="607" class="small-strong">4</text>
+  <rect x="124" y="638" width="244" height="48" rx="14" fill="#ffffff" stroke="#e1e6ed"/>
+  <text x="146" y="668" class="body">人物</text>
+  <rect x="326" y="650" width="24" height="24" rx="12" fill="#f3f5f8"/>
+  <text x="334" y="667" class="small">8</text>
+  <rect x="124" y="698" width="244" height="48" rx="14" fill="#ffffff" stroke="#e1e6ed"/>
+  <text x="146" y="728" class="body">世界 / 体系</text>
+  <rect x="326" y="710" width="24" height="24" rx="12" fill="#f3f5f8"/>
+  <text x="334" y="727" class="small">5</text>
+  <rect x="124" y="758" width="244" height="48" rx="14" fill="#ffffff" stroke="#e1e6ed"/>
+  <text x="146" y="788" class="body">伏笔</text>
+  <rect x="326" y="770" width="24" height="24" rx="12" fill="#f3f5f8"/>
+  <text x="334" y="787" class="small">3</text>
+  <text x="124" y="850" class="label">当前章相关</text>
+  <rect x="124" y="870" width="244" height="74" rx="14" class="subpanel"/>
+  <text x="144" y="898" class="small">人物</text>
+  <text x="144" y="922" class="body">林照 / 旧县尉之子</text>
+  <rect x="124" y="956" width="244" height="74" rx="14" class="subpanel"/>
+  <text x="144" y="984" class="small">伏笔</text>
+  <text x="144" y="1008" class="body">黄天符只在雨夜显形</text>
+  <rect x="124" y="1048" width="244" height="40" rx="12" fill="#ffffff" stroke="#e1e6ed"/>
+  <text x="188" y="1073" class="small-strong">项目设置</text>
+
+  <!-- AI Chat -->
+  <text x="432" y="300" class="label-dark">AI CHAT</text>
+  <text x="432" y="330" class="h1">AI 创作对话</text>
+  <text x="432" y="352" class="small">气泡式主工作区，保留上下文状态</text>
+  <rect x="914" y="304" width="130" height="38" rx="19" class="accent-soft"/>
+  <text x="946" y="328" class="small-strong">正文任务</text>
+  <rect x="432" y="378" width="480" height="48" rx="16" fill="#edf6ff" stroke="#cfe4ff"/>
+  <text x="454" y="407" class="body">当前参考：第一卷 / 第一章 / 伏笔 3 / 人物 8 / 时间线 6</text>
+  <rect x="728" y="462" width="316" height="84" rx="24" fill="#0a84ff" filter="url(#bubbleShadow)"/>
+  <text x="756" y="492" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif" font-size="12" fill="#dbeeff">无界</text>
+  <text x="756" y="522" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif" font-size="15" fill="#ffffff">把第一章下半段写出来，先给我三个推进方案。</text>
+  <rect x="432" y="582" width="506" height="172" rx="24" fill="#ffffff" stroke="#e1e6ed" filter="url(#bubbleShadow)"/>
+  <text x="460" y="614" class="small">贾维斯 / 写前规划</text>
+  <text x="460" y="652" class="body">我会优先读取：写作圣经、林照、黄天符、雨夜起兵、第一章摘要。</text>
+  <line x1="460" y1="674" x2="902" y2="674" class="hairline"/>
+  <text x="460" y="710" class="body">A. 爽点推进：雨夜公开反击，节奏最快。</text>
+  <text x="460" y="738" class="body">B. 战场悬疑：敌军异动更有张力。</text>
+  <rect x="432" y="782" width="506" height="56" rx="18" fill="#ffffff" stroke="#e1e6ed"/>
+  <circle cx="460" cy="810" r="6" class="accent"/>
+  <circle cx="484" cy="810" r="6" fill="#9cc7ff"/>
+  <circle cx="508" cy="810" r="6" fill="#cde3ff"/>
+  <text x="532" y="816" class="small">正在生成候选稿...</text>
+  <rect x="432" y="866" width="612" height="74" rx="22" fill="#ffffff" stroke="#dfe4ea" filter="url(#softShadow)"/>
+  <text x="456" y="896" class="small">任务模式</text>
+  <rect x="456" y="908" width="56" height="24" rx="12" fill="#171a1f"/>
+  <text x="472" y="925" class="white-text">聊天</text>
+  <rect x="522" y="908" width="56" height="24" rx="12" class="pill"/>
+  <text x="538" y="925" class="small">策划</text>
+  <rect x="588" y="908" width="56" height="24" rx="12" class="pill"/>
+  <text x="604" y="925" class="small">正文</text>
+  <rect x="654" y="908" width="56" height="24" rx="12" class="pill"/>
+  <text x="670" y="925" class="small">润色</text>
+  <rect x="432" y="962" width="612" height="94" rx="22" fill="#ffffff" stroke="#dfe4ea" filter="url(#softShadow)"/>
+  <text x="456" y="1000" class="body-muted">围绕 C 方案写 1500 字候选稿，保留雨夜、黄天符、旧友背叛三个要素。</text>
+  <rect x="982" y="986" width="44" height="44" rx="14" class="accent"/>
+  <path d="M996 1008h16M1008 996l12 12-12 12" class="icon-line-white"/>
+
+  <!-- Chapter Editor -->
+  <text x="432" y="1098" class="label-dark">CHAPTER EDITOR 作为写作模式独立第六区，此主画板用下方独立画布展示完整状态</text>
+
+  <!-- Right column -->
+  <text x="1112" y="300" class="label-dark">CHAPTER INSPECTOR</text>
+  <rect x="1112" y="320" width="364" height="356" rx="16" fill="#ffffff" stroke="#e1e6ed" filter="url(#softShadow)"/>
+  <text x="1136" y="354" class="h2">正文检查器</text>
+  <text x="1136" y="378" class="small">第一章：雨夜起兵</text>
+  <rect x="1136" y="404" width="316" height="64" rx="14" class="muted-fill"/>
+  <text x="1156" y="430" class="small">章节切换</text>
+  <text x="1156" y="452" class="body">第一章 雨夜起兵（上）</text>
+  <rect x="1136" y="488" width="150" height="58" rx="14" class="subpanel"/>
+  <text x="1156" y="514" class="small">全书字数</text>
+  <text x="1156" y="536" class="h2">15,170</text>
+  <rect x="1302" y="488" width="150" height="58" rx="14" class="subpanel"/>
+  <text x="1322" y="514" class="small">本章字数</text>
+  <text x="1322" y="536" class="h2">1,842</text>
+  <text x="1136" y="584" class="label">章节摘要</text>
+  <rect x="1136" y="604" width="316" height="48" rx="14" fill="#f8fafc" stroke="#e1e6ed"/>
+  <text x="1156" y="633" class="small">雨夜中，林照第一次看见黄天符发光...</text>
+
+  <text x="1112" y="720" class="label-dark">CANDIDATE PANEL</text>
+  <rect x="1112" y="740" width="364" height="348" rx="16" fill="#ffffff" stroke="#e1e6ed" filter="url(#softShadow)"/>
+  <text x="1136" y="774" class="h2">候选稿确认</text>
+  <text x="1136" y="798" class="small">AI 产物必须确认后才进入正文</text>
+  <rect x="1136" y="826" width="316" height="42" rx="14" class="accent-soft"/>
+  <text x="1156" y="852" class="small-strong">第一章 / 伏笔 3 / 人物 8 / 正文任务</text>
+  <rect x="1136" y="888" width="316" height="108" rx="16" fill="#f8fafc" stroke="#e1e6ed"/>
+  <text x="1156" y="918" class="body">《雨夜起兵》下半段候选稿</text>
+  <text x="1156" y="946" class="small">小河往年还能养鱼，如今只剩泥。林照踩在河滩上...</text>
+  <text x="1156" y="974" class="small">1,502 字 · 等待采纳</text>
+  <rect x="1136" y="1020" width="94" height="42" rx="14" class="accent"/>
+  <text x="1168" y="1046" class="white-text">追加</text>
+  <rect x="1246" y="1020" width="94" height="42" rx="14" fill="#ffffff" stroke="#e1e6ed"/>
+  <text x="1278" y="1046" class="small-strong">替换</text>
+  <rect x="1356" y="1020" width="94" height="42" rx="14" fill="#fff5f5" stroke="#ffd6d6"/>
+  <text x="1388" y="1046" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif" font-size="12" font-weight="700" fill="#d84a4a">丢弃</text>
+
+  <!-- Detached Chapter Editor full state -->
+  <rect x="100" y="1130" width="1400" height="0" fill="transparent"/>
+  <text x="80" y="1140" class="subtitle">注：完整 Chapter Editor 和设计系统组件见第二张 SVG：ai-novel-workbench-design-system.svg</text>
+</svg>

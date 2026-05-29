@@ -1,0 +1,285 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2400" height="1960" viewBox="0 0 2400 1960">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f7f8fb"/>
+      <stop offset="1" stop-color="#eef3f4"/>
+    </linearGradient>
+    <linearGradient id="avatar" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#e9f5ff"/>
+      <stop offset="1" stop-color="#94c5ff"/>
+    </linearGradient>
+    <linearGradient id="tabUser" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f4fbff"/>
+      <stop offset="1" stop-color="#98c8ff"/>
+    </linearGradient>
+    <linearGradient id="skillIcon" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f4fbff"/>
+      <stop offset="1" stop-color="#98c8ff"/>
+    </linearGradient>
+    <linearGradient id="coverA" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#eaf4ff"/>
+      <stop offset="1" stop-color="#90c2ff"/>
+    </linearGradient>
+    <linearGradient id="coverB" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f4fff8"/>
+      <stop offset="1" stop-color="#9addbd"/>
+    </linearGradient>
+    <linearGradient id="coverC" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fbf9ff"/>
+      <stop offset="1" stop-color="#b9a8ff"/>
+    </linearGradient>
+    <filter id="phoneShadow" x="-10%" y="-8%" width="120%" height="116%">
+      <feDropShadow dx="0" dy="24" stdDeviation="28" flood-color="#1d2b3a" flood-opacity="0.16"/>
+    </filter>
+    <filter id="soft" x="-8%" y="-8%" width="116%" height="116%">
+      <feDropShadow dx="0" dy="7" stdDeviation="12" flood-color="#1d2b3a" flood-opacity="0.08"/>
+    </filter>
+    <style>
+      .title { font: 700 34px -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", sans-serif; fill: #171a1f; }
+      .subtitle { font: 400 15px -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", sans-serif; fill: #747b86; }
+      .label { font: 700 11px -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", sans-serif; letter-spacing: 1.3px; fill: #8a929d; }
+      .h1 { font: 700 22px -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", sans-serif; fill: #171a1f; }
+      .h2 { font: 700 16px -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", sans-serif; fill: #171a1f; }
+      .body { font: 400 14px -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", sans-serif; fill: #374151; }
+      .small { font: 400 12px -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", sans-serif; fill: #747b86; }
+      .tiny { font: 400 10px -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", sans-serif; fill: #747b86; }
+      .strong { font: 700 12px -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", sans-serif; fill: #374151; }
+      .money { font: 800 28px -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", sans-serif; fill: #171a1f; }
+      .white { font: 700 12px -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", sans-serif; fill: #ffffff; }
+      .tab { font: 700 10px -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", sans-serif; fill: #8a929d; }
+      .tabActive { font: 700 10px -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", sans-serif; fill: #0a84ff; }
+      .phone { fill: #171a1f; filter: url(#phoneShadow); }
+      .screen { fill: #f7f8fb; }
+      .card { fill: #ffffff; stroke: #e1e6ed; stroke-width: 1; filter: url(#soft); }
+      .plain { fill: #ffffff; stroke: #e1e6ed; stroke-width: 1; }
+      .muted { fill: #f3f5f8; stroke: #e1e6ed; stroke-width: 1; }
+      .softBlue { fill: #e7f1ff; stroke: #c9dfff; stroke-width: 1; }
+      .softGreen { fill: #edf9f2; stroke: #cdebd8; stroke-width: 1; }
+      .softRed { fill: #fff5f5; stroke: #ffd6d6; stroke-width: 1; }
+      .accent { fill: #0a84ff; }
+      .success { fill: #30a46c; }
+      .icon { fill: none; stroke: #6b7280; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+      .iconActive { fill: none; stroke: #0a84ff; stroke-width: 1.9; stroke-linecap: round; stroke-linejoin: round; }
+      .tabGlass { fill: url(#tabUser); stroke: #ffffff; stroke-width: 1.1; filter: url(#soft); }
+      .tabShine { fill: #ffffff; opacity: 0.68; }
+    </style>
+  </defs>
+
+  <rect width="2400" height="1960" fill="url(#bg)"/>
+  <text x="80" y="72" class="title">用户中心 App 样板图 / AI 小说工具</text>
+  <text x="82" y="104" class="subtitle">5 个手机画板：用户中心、Skill、商城、公告、热门小说。每屏聚焦一个前台任务。</text>
+
+  <!-- App 1 User Center -->
+  <g transform="translate(80 170)">
+    <text x="0" y="-28" class="label">APP 01 / USER CENTER</text>
+    <rect x="0" y="0" width="390" height="844" rx="46" class="phone"/>
+    <rect x="14" y="18" width="362" height="808" rx="36" class="screen"/>
+    <rect x="157" y="34" width="76" height="5" rx="3" fill="#c8ced8"/>
+    <text x="34" y="76" class="small">我的</text>
+    <circle cx="344" cy="70" r="17" class="muted"/>
+    <path d="M338 70h12M344 64v12" class="icon"/>
+    <rect x="34" y="102" width="322" height="142" rx="24" class="card"/>
+    <circle cx="84" cy="154" r="34" fill="url(#avatar)"/>
+    <text x="72" y="162" class="h2">吴</text>
+    <text x="132" y="144" class="h2">无界写作者_长用户名示例</text>
+    <text x="132" y="170" class="small">会员有效期 28 天</text>
+    <rect x="132" y="190" width="92" height="28" rx="14" class="softBlue"/>
+    <text x="154" y="209" class="tiny">创作中 3 部</text>
+    <rect x="34" y="262" width="322" height="104" rx="22" class="card"/>
+    <text x="58" y="302" class="small">当前余额</text>
+    <text x="58" y="340" class="money">¥ 128.60</text>
+    <rect x="250" y="304" width="72" height="34" rx="12" class="accent"/>
+    <text x="270" y="326" class="white">充值</text>
+    <text x="34" y="406" class="label">服务入口</text>
+    <rect x="34" y="428" width="322" height="58" rx="18" class="plain"/>
+    <circle cx="62" cy="457" r="17" class="softBlue"/>
+    <text x="56" y="462" class="strong">S</text>
+    <text x="92" y="453" class="body">Skill</text>
+    <text x="92" y="471" class="tiny">AI 写作能力库</text>
+    <path d="M326 451l7 7l-7 7" class="icon"/>
+    <rect x="34" y="502" width="322" height="58" rx="18" class="plain"/>
+    <circle cx="62" cy="531" r="17" class="softGreen"/>
+    <text x="56" y="536" class="strong">商</text>
+    <text x="92" y="527" class="body">商城页面</text>
+    <text x="92" y="545" class="tiny">套餐、余额、权益</text>
+    <path d="M326 525l7 7l-7 7" class="icon"/>
+    <rect x="34" y="576" width="322" height="58" rx="18" class="plain"/>
+    <circle cx="62" cy="605" r="17" fill="#fff7e8" stroke="#f5dbad"/>
+    <text x="56" y="610" class="strong">告</text>
+    <text x="92" y="601" class="body">公告内容</text>
+    <text x="92" y="619" class="tiny">更新、维护、活动</text>
+    <path d="M326 599l7 7l-7 7" class="icon"/>
+    <rect x="34" y="650" width="322" height="58" rx="18" class="plain"/>
+    <circle cx="62" cy="679" r="17" fill="#fff0f2" stroke="#ffd0d8"/>
+    <text x="56" y="684" class="strong">热</text>
+    <text x="92" y="675" class="body">热门小说</text>
+    <text x="92" y="693" class="tiny">榜单、作品、分类</text>
+    <path d="M326 673l7 7l-7 7" class="icon"/>
+    <rect x="34" y="752" width="322" height="56" rx="22" fill="#ffffff" stroke="#e1e6ed"/>
+    <g transform="translate(60 762)">
+      <rect x="0" y="0" width="28" height="28" rx="10" class="tabGlass"/>
+      <circle cx="9" cy="8" r="4" class="tabShine"/>
+      <path d="M8 18c5-4 9-4 14 0M8 12c5-4 9-4 14 0" class="iconActive"/>
+      <text x="-2" y="42" class="tabActive">我的</text>
+    </g>
+    <text x="138" y="804" class="tab">创作</text><text x="216" y="804" class="tab">商城</text><text x="294" y="804" class="tab">消息</text>
+  </g>
+
+  <!-- App 2 Skill -->
+  <g transform="translate(540 170)">
+    <text x="0" y="-28" class="label">APP 02 / SKILL</text>
+    <rect width="390" height="844" rx="46" class="phone"/>
+    <rect x="14" y="18" width="362" height="808" rx="36" class="screen"/>
+    <rect x="157" y="34" width="76" height="5" rx="3" fill="#c8ced8"/>
+    <text x="34" y="80" class="h1">Skill</text>
+    <text x="34" y="108" class="small">像技能库一样管理 AI 写作能力</text>
+    <rect x="34" y="134" width="322" height="44" rx="16" class="plain"/>
+    <path d="M56 156a8 8 0 1 0 16 0a8 8 0 1 0 -16 0M69 162l8 8" class="icon"/>
+    <text x="90" y="162" class="small">搜索 Skill、能力、使用场景</text>
+    <rect x="34" y="196" width="70" height="32" rx="16" class="accent"/>
+    <text x="58" y="217" class="white">全部</text>
+    <rect x="114" y="196" width="70" height="32" rx="16" class="plain"/>
+    <text x="132" y="217" class="strong">生成</text>
+    <rect x="194" y="196" width="70" height="32" rx="16" class="plain"/>
+    <text x="212" y="217" class="strong">记忆</text>
+    <rect x="274" y="196" width="70" height="32" rx="16" class="plain"/>
+    <text x="292" y="217" class="strong">检查</text>
+    <rect x="34" y="254" width="322" height="118" rx="22" class="card"/>
+    <rect x="58" y="282" width="48" height="48" rx="16" fill="url(#skillIcon)"/>
+    <text x="76" y="313" class="white">S</text>
+    <text x="124" y="292" class="h2">正文生成 Skill</text>
+    <text x="124" y="318" class="small">从节拍生成候选正文</text>
+    <text x="58" y="350" class="tiny">输出进入候选稿，不直接写入正文。</text>
+    <rect x="246" y="326" width="64" height="30" rx="11" class="accent"/>
+    <text x="264" y="346" class="white">启用</text>
+    <rect x="34" y="390" width="322" height="118" rx="22" class="card"/>
+    <rect x="58" y="418" width="48" height="48" rx="16" class="softGreen"/>
+    <text x="76" y="449" class="strong">界</text>
+    <text x="124" y="428" class="h2">世界观 Skill</text>
+    <text x="124" y="454" class="small">抽取地点、势力、规则</text>
+    <text x="58" y="486" class="tiny">把对话和正文沉淀为结构化资料。</text>
+    <rect x="246" y="462" width="64" height="30" rx="11" class="accent"/>
+    <text x="264" y="482" class="white">启用</text>
+    <rect x="34" y="526" width="322" height="118" rx="22" class="card"/>
+    <rect x="58" y="554" width="48" height="48" rx="16" fill="#f5f1ff" stroke="#ded4ff"/>
+    <text x="76" y="585" class="strong">润</text>
+    <text x="124" y="564" class="h2">润色 Skill</text>
+    <text x="124" y="590" class="small">语气、节奏、对白增强</text>
+    <text x="58" y="622" class="tiny">保留事实，只优化表达和场景质感。</text>
+    <rect x="246" y="598" width="64" height="30" rx="11" class="accent"/>
+    <text x="264" y="618" class="white">启用</text>
+    <rect x="34" y="666" width="322" height="62" rx="20" class="softBlue"/>
+    <text x="58" y="696" class="h2">详情抽屉</text>
+    <text x="58" y="718" class="tiny">展示输入要求、消耗点数、示例结果。</text>
+    <rect x="34" y="752" width="322" height="56" rx="22" fill="#ffffff" stroke="#e1e6ed"/>
+    <text x="62" y="786" class="tabActive">我的</text><text x="140" y="786" class="tab">创作</text><text x="218" y="786" class="tab">商城</text><text x="296" y="786" class="tab">消息</text>
+  </g>
+
+  <!-- App 3 Store -->
+  <g transform="translate(1000 170)">
+    <text x="0" y="-28" class="label">APP 03 / STORE</text>
+    <rect width="390" height="844" rx="46" class="phone"/>
+    <rect x="14" y="18" width="362" height="808" rx="36" class="screen"/>
+    <rect x="157" y="34" width="76" height="5" rx="3" fill="#c8ced8"/>
+    <text x="34" y="80" class="h1">商城页面</text>
+    <text x="34" y="108" class="small">余额充值、套餐购买、权益说明</text>
+    <rect x="34" y="134" width="322" height="118" rx="22" class="card"/>
+    <text x="58" y="174" class="small">当前余额</text>
+    <text x="58" y="214" class="money">¥ 128.60</text>
+    <rect x="246" y="178" width="76" height="36" rx="12" class="accent"/>
+    <text x="266" y="201" class="white">充值</text>
+    <text x="34" y="292" class="label">推荐套餐</text>
+    <rect x="34" y="314" width="322" height="120" rx="22" class="card"/>
+    <rect x="58" y="338" width="76" height="28" rx="14" class="softBlue"/>
+    <text x="78" y="357" class="strong">推荐</text>
+    <text x="58" y="398" class="h2">长篇月卡</text>
+    <text x="234" y="398" class="money">¥58</text>
+    <text x="58" y="420" class="small">7200 AI 点数 · Skill 次数加成</text>
+    <rect x="34" y="448" width="322" height="104" rx="22" class="plain"/>
+    <text x="58" y="490" class="h2">轻量创作包</text>
+    <text x="244" y="490" class="h1">¥18</text>
+    <text x="58" y="516" class="small">1800 AI 点数 · 适合体验</text>
+    <rect x="34" y="566" width="322" height="104" rx="22" class="plain"/>
+    <text x="58" y="608" class="h2">Skill 组合包</text>
+    <text x="232" y="608" class="h1">¥128</text>
+    <text x="58" y="634" class="small">6 项进阶 Skill · 6000 点数</text>
+    <rect x="34" y="692" width="322" height="44" rx="16" class="softRed"/>
+    <text x="58" y="720" class="strong">余额低于 ¥20 时使用该浅红提示</text>
+    <rect x="34" y="752" width="322" height="56" rx="22" fill="#ffffff" stroke="#e1e6ed"/>
+    <text x="62" y="786" class="tab">我的</text><text x="140" y="786" class="tab">创作</text><text x="218" y="786" class="tabActive">商城</text><text x="296" y="786" class="tab">消息</text>
+  </g>
+
+  <!-- App 4 Announcements -->
+  <g transform="translate(1460 170)">
+    <text x="0" y="-28" class="label">APP 04 / ANNOUNCEMENTS</text>
+    <rect width="390" height="844" rx="46" class="phone"/>
+    <rect x="14" y="18" width="362" height="808" rx="36" class="screen"/>
+    <rect x="157" y="34" width="76" height="5" rx="3" fill="#c8ced8"/>
+    <text x="34" y="80" class="h1">公告内容</text>
+    <text x="34" y="108" class="small">更新、维护、活动通知</text>
+    <rect x="34" y="134" width="322" height="92" rx="20" class="softRed"/>
+    <text x="58" y="172" class="h2">重要：模型服务维护通知</text>
+    <text x="58" y="200" class="small">今天 09:30 · 影响 AI 生成速度</text>
+    <rect x="34" y="244" width="322" height="84" rx="20" class="card"/>
+    <text x="58" y="282" class="h2">版本更新 2.4.0</text>
+    <text x="58" y="306" class="small">新增伏笔检查和摘要导出</text>
+    <rect x="34" y="344" width="322" height="112" rx="20" class="card"/>
+    <text x="58" y="382" class="h2">超长标题换行示例公告</text>
+    <text x="58" y="406" class="small">当公告标题特别长时，第二行继续展示，</text>
+    <text x="58" y="428" class="small">不遮挡入口与状态。</text>
+    <rect x="34" y="486" width="322" height="214" rx="22" class="plain"/>
+    <rect x="58" y="516" width="76" height="28" rx="14" class="softRed"/>
+    <text x="82" y="535" class="strong">重要</text>
+    <text x="58" y="574" class="h2">公告详情预览</text>
+    <text x="58" y="604" class="body">维护期间 AI 对话、正文生成、润色改写</text>
+    <text x="58" y="630" class="body">可能出现短暂排队。</text>
+    <text x="58" y="662" class="small">候选稿、正文、资料库内容不受影响。</text>
+    <rect x="34" y="752" width="322" height="56" rx="22" fill="#ffffff" stroke="#e1e6ed"/>
+    <text x="62" y="786" class="tabActive">我的</text><text x="140" y="786" class="tab">创作</text><text x="218" y="786" class="tab">商城</text><text x="296" y="786" class="tab">消息</text>
+  </g>
+
+  <!-- App 5 Hot Novels -->
+  <g transform="translate(80 1060)">
+    <text x="0" y="-28" class="label">APP 05 / HOT NOVELS</text>
+    <rect width="390" height="844" rx="46" class="phone"/>
+    <rect x="14" y="18" width="362" height="808" rx="36" class="screen"/>
+    <rect x="157" y="34" width="76" height="5" rx="3" fill="#c8ced8"/>
+    <text x="34" y="80" class="h1">热门小说</text>
+    <text x="34" y="108" class="small">榜单、分类与作品卡片</text>
+    <rect x="34" y="134" width="70" height="32" rx="16" class="accent"/>
+    <text x="58" y="155" class="white">全部</text>
+    <rect x="114" y="134" width="70" height="32" rx="16" class="plain"/>
+    <text x="138" y="155" class="strong">玄幻</text>
+    <rect x="194" y="134" width="70" height="32" rx="16" class="plain"/>
+    <text x="218" y="155" class="strong">悬疑</text>
+    <rect x="274" y="134" width="70" height="32" rx="16" class="plain"/>
+    <text x="298" y="155" class="strong">都市</text>
+    <rect x="34" y="194" width="322" height="96" rx="20" class="softBlue"/>
+    <text x="58" y="234" class="h2">01 乱世风起黄天策</text>
+    <text x="58" y="260" class="small">热度 98.7 · 玄幻 · 无界写作者</text>
+    <rect x="34" y="308" width="322" height="128" rx="22" class="card"/>
+    <rect x="58" y="332" width="70" height="84" rx="14" fill="url(#coverA)"/>
+    <text x="76" y="380" class="white">封面</text>
+    <text x="148" y="344" class="h2">乱世风起黄天策</text>
+    <text x="148" y="370" class="small">黄天符现世，少年在乱世里寻找</text>
+    <text x="148" y="392" class="small">新的秩序与盟友。</text>
+    <rect x="148" y="406" width="66" height="24" rx="12" class="softBlue"/>
+    <text x="164" y="423" class="tiny">玄幻</text>
+    <rect x="34" y="456" width="322" height="128" rx="22" class="card"/>
+    <rect x="58" y="480" width="70" height="84" rx="14" fill="url(#coverB)"/>
+    <text x="76" y="528" class="white">封面</text>
+    <text x="148" y="492" class="h2">星门尽头</text>
+    <text x="148" y="518" class="small">舰队穿过最后一扇星门，发现</text>
+    <text x="148" y="540" class="small">文明残响。</text>
+    <rect x="148" y="554" width="66" height="24" rx="12" class="softGreen"/>
+    <text x="164" y="571" class="tiny">科幻</text>
+    <rect x="34" y="604" width="322" height="128" rx="22" class="card"/>
+    <rect x="58" y="628" width="70" height="84" rx="14" fill="url(#coverC)"/>
+    <text x="76" y="676" class="white">封面</text>
+    <text x="148" y="640" class="h2">长标题作品名换行示例</text>
+    <text x="148" y="664" class="small">长标题拆成两行，简介仍保留</text>
+    <text x="148" y="686" class="small">可阅读空间。</text>
+    <rect x="34" y="752" width="322" height="56" rx="22" fill="#ffffff" stroke="#e1e6ed"/>
+    <text x="62" y="786" class="tabActive">我的</text><text x="140" y="786" class="tab">创作</text><text x="218" y="786" class="tab">商城</text><text x="296" y="786" class="tab">消息</text>
+  </g>
+</svg>

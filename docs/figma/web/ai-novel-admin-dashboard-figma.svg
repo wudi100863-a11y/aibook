@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1180" viewBox="0 0 1600 1180">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f8fafc"/>
+      <stop offset="0.58" stop-color="#f2f6fa"/>
+      <stop offset="1" stop-color="#eef4f8"/>
+    </linearGradient>
+    <linearGradient id="blue" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0a84ff"/>
+      <stop offset="1" stop-color="#4aa3ff"/>
+    </linearGradient>
+    <filter id="shadow" x="-6%" y="-6%" width="112%" height="116%">
+      <feDropShadow dx="0" dy="20" stdDeviation="28" flood-color="#172033" flood-opacity="0.12"/>
+    </filter>
+    <filter id="soft" x="-8%" y="-8%" width="116%" height="120%">
+      <feDropShadow dx="0" dy="10" stdDeviation="16" flood-color="#172033" flood-opacity="0.08"/>
+    </filter>
+    <style>
+      .title { font: 800 38px -apple-system, BlinkMacSystemFont, "SF Pro Display", "PingFang SC", "Microsoft YaHei", sans-serif; fill: #111827; }
+      .subtitle { font: 400 16px -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang SC", "Microsoft YaHei", sans-serif; fill: #667386; }
+      .h2 { font: 750 20px -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang SC", "Microsoft YaHei", sans-serif; fill: #172033; }
+      .h3 { font: 700 15px -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang SC", "Microsoft YaHei", sans-serif; fill: #263243; }
+      .body { font: 400 14px -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang SC", "Microsoft YaHei", sans-serif; fill: #526171; }
+      .small { font: 400 12px -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang SC", "Microsoft YaHei", sans-serif; fill: #7a8696; }
+      .label { font: 700 11px -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang SC", "Microsoft YaHei", sans-serif; fill: #6f8196; letter-spacing: 1.2px; }
+      .white { font: 700 14px -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang SC", "Microsoft YaHei", sans-serif; fill: #ffffff; }
+      .panel { fill: rgba(255,255,255,0.9); stroke: #dfe7ef; stroke-width: 1; filter: url(#shadow); }
+      .card { fill: #ffffff; stroke: #e0e7ef; stroke-width: 1; filter: url(#soft); }
+      .soft { fill: #f5f8fb; stroke: #e0e7ef; stroke-width: 1; }
+      .blueSoft { fill: #eaf4ff; stroke: #c8dfff; stroke-width: 1; }
+      .greenSoft { fill: #edf8f2; stroke: #cde9d9; stroke-width: 1; }
+      .amberSoft { fill: #fff8ea; stroke: #f2ddb2; stroke-width: 1; }
+      .redSoft { fill: #fff4f4; stroke: #ffd4d4; stroke-width: 1; }
+      .blue { fill: url(#blue); }
+      .icon { fill: none; stroke: #607083; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+      .iconWhite { fill: none; stroke: #ffffff; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+    </style>
+  </defs>
+
+  <rect width="1600" height="1180" fill="url(#bg)"/>
+  <text x="86" y="82" class="label">ADMIN DESIGN INDEX</text>
+  <text x="82" y="142" class="title">管理员后台已拆分为独立页面</text>
+  <text x="86" y="184" class="subtitle">旧版单页后台过于集中，本入口图只作为索引；完整拆分页见 admin 文件夹。</text>
+
+  <rect x="80" y="238" width="1440" height="798" rx="34" class="panel"/>
+  <rect x="118" y="278" width="1364" height="104" rx="26" fill="#ffffff" stroke="#dfe7ef"/>
+  <rect x="150" y="308" width="44" height="44" rx="14" fill="#172033"/>
+  <path d="M164 330h16M164 338h22M164 322h20" class="iconWhite"/>
+  <text x="214" y="324" class="h2">墨境 Admin / Split Pages</text>
+  <text x="214" y="350" class="body">统一左侧导航 + 顶栏工具区 + 右侧详情抽屉。各模块独立设计，避免一个页面承载全部后台操作。</text>
+  <rect x="1194" y="310" width="238" height="42" rx="16" class="blue"/>
+  <text x="1242" y="337" class="white">打开拆分页设计稿</text>
+
+  <rect x="120" y="426" width="410" height="176" rx="24" class="card"/>
+  <text x="154" y="470" class="label">01</text>
+  <text x="154" y="506" class="h2">Dashboard</text>
+  <text x="154" y="536" class="body">关键指标、待处理事项、AI 健康度、十章压力观测和运营事件。</text>
+  <rect x="154" y="558" width="118" height="30" rx="14" class="blueSoft"/>
+  <text x="180" y="578" class="small">总览入口</text>
+
+  <rect x="594" y="426" width="410" height="176" rx="24" class="card"/>
+  <text x="628" y="470" class="label">02</text>
+  <text x="628" y="506" class="h2">Users &amp; Projects</text>
+  <text x="628" y="536" class="body">用户列表、项目详情、额度补偿、项目活动和右侧详情抽屉。</text>
+  <rect x="628" y="558" width="126" height="30" rx="14" class="greenSoft"/>
+  <text x="654" y="578" class="small">运营处理</text>
+
+  <rect x="1068" y="426" width="410" height="176" rx="24" class="card"/>
+  <text x="1102" y="470" class="label">03</text>
+  <text x="1102" y="506" class="h2">AI Ops</text>
+  <text x="1102" y="536" class="body">模型配置、队列健康、失败任务、AI 调用日志与重试入口。</text>
+  <rect x="1102" y="558" width="126" height="30" rx="14" class="redSoft"/>
+  <text x="1128" y="578" class="small">故障处理</text>
+
+  <rect x="120" y="638" width="410" height="176" rx="24" class="card"/>
+  <text x="154" y="682" class="label">04</text>
+  <text x="154" y="718" class="h2">Skill Review</text>
+  <text x="154" y="748" class="body">审核状态、发布状态、官方推荐、价格、分成和审核备注。</text>
+  <rect x="154" y="770" width="126" height="30" rx="14" class="amberSoft"/>
+  <text x="180" y="790" class="small">审核队列</text>
+
+  <rect x="594" y="638" width="410" height="176" rx="24" class="card"/>
+  <text x="628" y="682" class="label">05</text>
+  <text x="628" y="718" class="h2">Commerce &amp; Quota</text>
+  <text x="628" y="748" class="body">会员套餐、额度包、支付订单、提现申请和人工补偿。</text>
+  <rect x="628" y="770" width="126" height="30" rx="14" class="blueSoft"/>
+  <text x="654" y="790" class="small">商业化</text>
+
+  <rect x="1068" y="638" width="410" height="176" rx="24" class="card"/>
+  <text x="1102" y="682" class="label">06</text>
+  <text x="1102" y="718" class="h2">Governance</text>
+  <text x="1102" y="748" class="body">公告发布、项目审计、内容处理记录和高影响操作留痕。</text>
+  <rect x="1102" y="770" width="126" height="30" rx="14" class="greenSoft"/>
+  <text x="1128" y="790" class="small">内容治理</text>
+
+  <rect x="120" y="850" width="410" height="120" rx="24" class="card"/>
+  <text x="154" y="894" class="label">07</text>
+  <text x="154" y="930" class="h2">Settings &amp; Invitations</text>
+  <text x="154" y="960" class="body">邀请码、后台权限、部署安全和发布前检查项。</text>
+
+  <rect x="594" y="850" width="884" height="120" rx="24" class="soft"/>
+  <text x="628" y="898" class="h3">文件位置</text>
+  <text x="628" y="928" class="body">docs/figma/web/admin/ai-novel-admin-split-pages.svg</text>
+  <text x="628" y="956" class="small">导入 Figma 后建议按 Admin / 01-07 拆成独立 Frame 或页面。</text>
+
+  <text x="84" y="1102" class="small">AI 小说工具 · 管理员后台拆分索引图 · 旧单页设计已替换为导航入口</text>
+</svg>

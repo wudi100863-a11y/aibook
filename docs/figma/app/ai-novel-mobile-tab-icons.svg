@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="520" viewBox="0 0 1200 520">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f7f8fb"/>
+      <stop offset="1" stop-color="#eef3f4"/>
+    </linearGradient>
+    <linearGradient id="blueGlass" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f4fbff"/>
+      <stop offset="0.52" stop-color="#dcecff"/>
+      <stop offset="1" stop-color="#98c8ff"/>
+    </linearGradient>
+    <linearGradient id="greenGlass" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fbfff8"/>
+      <stop offset="0.54" stop-color="#dff5e9"/>
+      <stop offset="1" stop-color="#8fd6b1"/>
+    </linearGradient>
+    <linearGradient id="violetGlass" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fcfbff"/>
+      <stop offset="0.54" stop-color="#ebe7ff"/>
+      <stop offset="1" stop-color="#b8a7ff"/>
+    </linearGradient>
+    <linearGradient id="amberGlass" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fffdf7"/>
+      <stop offset="0.56" stop-color="#fff0c8"/>
+      <stop offset="1" stop-color="#ffc46b"/>
+    </linearGradient>
+    <filter id="cardShadow" x="-18%" y="-18%" width="136%" height="136%">
+      <feDropShadow dx="0" dy="22" stdDeviation="22" flood-color="#1d2b3a" flood-opacity="0.14"/>
+    </filter>
+    <filter id="iconShadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="8" stdDeviation="8" flood-color="#1d2b3a" flood-opacity="0.16"/>
+    </filter>
+    <style>
+      .title { font: 700 34px -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", sans-serif; fill: #171a1f; }
+      .subtitle { font: 400 15px -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", sans-serif; fill: #747b86; }
+      .label { font: 700 18px -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", sans-serif; fill: #171a1f; }
+      .small { font: 400 13px -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", sans-serif; fill: #747b86; }
+      .line-dark { fill: none; stroke: #172033; stroke-width: 5; stroke-linecap: round; stroke-linejoin: round; filter: url(#iconShadow); }
+      .line-blue { fill: none; stroke: #0a84ff; stroke-width: 5; stroke-linecap: round; stroke-linejoin: round; filter: url(#iconShadow); }
+      .line-green { fill: none; stroke: #16885a; stroke-width: 5; stroke-linecap: round; stroke-linejoin: round; filter: url(#iconShadow); }
+      .line-violet { fill: none; stroke: #6554d9; stroke-width: 5; stroke-linecap: round; stroke-linejoin: round; filter: url(#iconShadow); }
+      .line-amber { fill: none; stroke: #aa6a00; stroke-width: 5; stroke-linecap: round; stroke-linejoin: round; filter: url(#iconShadow); }
+      .shine { fill: #ffffff; opacity: 0.68; }
+    </style>
+  </defs>
+
+  <rect width="1200" height="520" fill="url(#bg)"/>
+  <text x="64" y="70" class="title">AI 小说工具 / 移动端 Tab 图标资产</text>
+  <text x="66" y="102" class="subtitle">玻璃质感图标，可导入 Figma 后作为底部 Tab Bar 的图标组件使用。</text>
+
+  <!-- Knowledge -->
+  <g transform="translate(80 158)">
+    <rect width="210" height="240" rx="36" fill="#ffffff" stroke="#e1e6ed" filter="url(#cardShadow)"/>
+    <rect x="51" y="36" width="108" height="108" rx="30" fill="url(#greenGlass)" stroke="#ffffff" stroke-width="2"/>
+    <ellipse cx="92" cy="60" rx="36" ry="10" class="shine"/>
+    <path d="M78 72h30c12 0 21 9 21 21v48H99c-12 0-21-9-21-21V72Z" class="line-green"/>
+    <path d="M132 72h-30c-12 0-21 9-21 21v48h30c12 0 21-9 21-21V72Z" class="line-green"/>
+    <path d="M96 92h18M96 112h18" class="line-green"/>
+    <text x="86" y="186" class="label">资料</text>
+    <text x="49" y="215" class="small">书库 / 结构化记忆</text>
+  </g>
+
+  <!-- AI -->
+  <g transform="translate(354 158)">
+    <rect width="210" height="240" rx="36" fill="#ffffff" stroke="#e1e6ed" filter="url(#cardShadow)"/>
+    <rect x="51" y="36" width="108" height="108" rx="30" fill="url(#blueGlass)" stroke="#ffffff" stroke-width="2"/>
+    <ellipse cx="92" cy="60" rx="36" ry="10" class="shine"/>
+    <path d="M72 88c20-19 51-19 71 0c20 20 20 51 0 71H91c-20-20-20-51-19-71Z" class="line-blue"/>
+    <path d="M106 59l5 15l15 5l-15 5l-5 15l-5-15l-15-5l15-5l5-15Z" class="line-blue"/>
+    <path d="M139 68l3 9l9 3l-9 3l-3 9l-3-9l-9-3l9-3l3-9Z" class="line-blue"/>
+    <text x="94" y="186" class="label">AI</text>
+    <text x="51" y="215" class="small">星光气泡 / 创作</text>
+  </g>
+
+  <!-- Editor -->
+  <g transform="translate(628 158)">
+    <rect width="210" height="240" rx="36" fill="#ffffff" stroke="#e1e6ed" filter="url(#cardShadow)"/>
+    <rect x="51" y="36" width="108" height="108" rx="30" fill="url(#violetGlass)" stroke="#ffffff" stroke-width="2"/>
+    <ellipse cx="92" cy="60" rx="36" ry="10" class="shine"/>
+    <path d="M76 62h56l22 22v70H76V62Z" class="line-violet"/>
+    <path d="M132 62v22h22M94 100h38M94 120h30" class="line-violet"/>
+    <path d="M116 150l30-30l12 12l-30 30l-16 4l4-16Z" class="line-violet"/>
+    <text x="86" y="186" class="label">正文</text>
+    <text x="54" y="215" class="small">文档笔记 / 编辑</text>
+  </g>
+
+  <!-- Candidates -->
+  <g transform="translate(902 158)">
+    <rect width="210" height="240" rx="36" fill="#ffffff" stroke="#e1e6ed" filter="url(#cardShadow)"/>
+    <rect x="51" y="36" width="108" height="108" rx="30" fill="url(#amberGlass)" stroke="#ffffff" stroke-width="2"/>
+    <ellipse cx="92" cy="60" rx="36" ry="10" class="shine"/>
+    <path d="M68 92h72l12 30v36H56v-36l12-30Z" class="line-amber"/>
+    <path d="M80 68h48M80 116h48M92 140h24" class="line-amber"/>
+    <path d="M68 122h24c4 12 12 18 24 18s20-6 24-18h24" class="line-amber"/>
+    <text x="86" y="186" class="label">候选</text>
+    <text x="56" y="215" class="small">收件箱 / 待确认</text>
+  </g>
+</svg>

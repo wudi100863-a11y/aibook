@@ -1,0 +1,153 @@
+<svg width="1440" height="1100" viewBox="0 0 1440 1100" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="130" y1="0" x2="1240" y2="1080" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#F9FCFF"/>
+      <stop offset="0.45" stop-color="#EEF7FF"/>
+      <stop offset="1" stop-color="#FFF8F1"/>
+    </linearGradient>
+    <linearGradient id="phone" x1="340" y1="84" x2="690" y2="1018" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.88"/>
+      <stop offset="0.52" stop-color="#F7FBFF" stop-opacity="0.72"/>
+      <stop offset="1" stop-color="#FFF9F1" stop-opacity="0.82"/>
+    </linearGradient>
+    <linearGradient id="glass" x1="406" y1="164" x2="650" y2="630" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.86"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0.42"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="886" y1="160" x2="1108" y2="386" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#58B6FF"/>
+      <stop offset="1" stop-color="#3C6DFF"/>
+    </linearGradient>
+    <linearGradient id="ink" x1="504" y1="348" x2="683" y2="552" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#18273E"/>
+      <stop offset="1" stop-color="#52657E"/>
+    </linearGradient>
+    <filter id="shadow" x="230" y="30" width="560" height="1040" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feFlood flood-opacity="0" result="BackgroundImageFix"/>
+      <feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+      <feOffset dy="28"/>
+      <feGaussianBlur stdDeviation="42"/>
+      <feColorMatrix type="matrix" values="0 0 0 0 0.101961 0 0 0 0 0.176471 0 0 0 0 0.270588 0 0 0 0.18 0"/>
+      <feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_1_1"/>
+      <feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_1_1" result="shape"/>
+    </filter>
+    <filter id="soft" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="24"/>
+    </filter>
+    <style>
+      .title { font-family: "PingFang SC", "Microsoft YaHei", sans-serif; font-size: 52px; font-weight: 800; letter-spacing: 0; fill: #172235; }
+      .h1 { font-family: "PingFang SC", "Microsoft YaHei", sans-serif; font-size: 28px; font-weight: 800; fill: #172235; }
+      .h2 { font-family: "PingFang SC", "Microsoft YaHei", sans-serif; font-size: 18px; font-weight: 800; fill: #172235; }
+      .body { font-family: "PingFang SC", "Microsoft YaHei", sans-serif; font-size: 15px; font-weight: 500; fill: #53657D; }
+      .small { font-family: "PingFang SC", "Microsoft YaHei", sans-serif; font-size: 12px; font-weight: 700; fill: #7B8CA4; }
+      .tiny { font-family: "PingFang SC", "Microsoft YaHei", sans-serif; font-size: 10.5px; font-weight: 700; fill: #8897AA; }
+      .white { fill: #FFFFFF; }
+      .muted { fill: #6B7E96; }
+      .line { stroke: rgba(255,255,255,0.72); stroke-width: 1; }
+    </style>
+  </defs>
+
+  <rect width="1440" height="1100" fill="url(#bg)"/>
+  <circle cx="222" cy="188" r="170" fill="#A9DBFF" opacity="0.34" filter="url(#soft)"/>
+  <circle cx="1202" cy="222" r="210" fill="#FFE2C4" opacity="0.46" filter="url(#soft)"/>
+  <circle cx="1160" cy="842" r="230" fill="#BEE8DC" opacity="0.32" filter="url(#soft)"/>
+  <path d="M0 980C184 898 316 954 480 994C662 1038 798 1006 942 938C1124 852 1280 850 1440 928V1100H0V980Z" fill="#FFFFFF" opacity="0.48"/>
+
+  <text x="820" y="174" class="title">墨境 AI</text>
+  <text x="820" y="226" class="h1">不是聊天工具，是长篇创作驾驶舱</text>
+  <text x="820" y="268" class="body">Liquid Glass 写作空间，把 AI 对话、正文、资料库、候选稿和十章流程融合在一个移动端创作场。</text>
+
+  <g transform="translate(820 326)">
+    <rect x="0" y="0" width="190" height="88" rx="28" fill="white" fill-opacity="0.58" stroke="white"/>
+    <text x="24" y="34" class="small">今日生成</text>
+    <text x="24" y="66" class="h2">8,420 字</text>
+    <rect x="210" y="0" width="190" height="88" rx="28" fill="white" fill-opacity="0.58" stroke="white"/>
+    <text x="234" y="34" class="small">当前章节</text>
+    <text x="234" y="66" class="h2">第 3 章</text>
+    <rect x="420" y="0" width="190" height="88" rx="28" fill="white" fill-opacity="0.58" stroke="white"/>
+    <text x="444" y="34" class="small">候选稿</text>
+    <text x="444" y="66" class="h2">2 条待确认</text>
+  </g>
+
+  <g transform="translate(820 464)">
+    <rect x="0" y="0" width="604" height="286" rx="38" fill="white" fill-opacity="0.62" stroke="white"/>
+    <text x="34" y="54" class="h1">2026 视觉关键词</text>
+    <g transform="translate(34 86)">
+      <rect x="0" y="0" width="164" height="54" rx="20" fill="#172235"/>
+      <text x="22" y="34" class="small white">Liquid Glass</text>
+      <rect x="184" y="0" width="132" height="54" rx="20" fill="#EAF4FF"/>
+      <text x="206" y="34" class="small" fill="#2F6FFF">Bento 卡片</text>
+      <rect x="336" y="0" width="160" height="54" rx="20" fill="#FFF1DF"/>
+      <text x="358" y="34" class="small" fill="#B96B22">纸张编辑器</text>
+    </g>
+    <text x="34" y="174" class="body">核心不是堆功能，而是让作者感觉进入一个安静、精致、有空间深度的创作房间。</text>
+    <text x="34" y="212" class="body">AI 的建议以可选择卡片出现，正文像手稿纸，资料库像灵感抽屉。</text>
+  </g>
+
+  <g filter="url(#shadow)">
+    <rect x="312" y="68" width="396" height="960" rx="58" fill="#101725"/>
+    <rect x="324" y="80" width="372" height="936" rx="48" fill="url(#phone)"/>
+    <rect x="448" y="98" width="126" height="28" rx="14" fill="#111827" opacity="0.9"/>
+
+    <g transform="translate(348 142)">
+      <text x="0" y="18" class="small">墨境 AI</text>
+      <text x="0" y="54" class="h1">第 3 章 · 山雨欲来</text>
+      <rect x="236" y="0" width="86" height="34" rx="17" fill="#ECF6FF"/>
+      <text x="254" y="22" class="tiny" fill="#2F6FFF">7.8 万字</text>
+    </g>
+
+    <g transform="translate(348 220)">
+      <rect x="0" y="0" width="324" height="96" rx="30" fill="url(#glass)" stroke="#FFFFFF"/>
+      <circle cx="42" cy="48" r="22" fill="url(#accent)"/>
+      <text x="78" y="38" class="h2">AI 正在整理资料</text>
+      <text x="78" y="66" class="small">人物 · 伏笔 · 上章摘要 · 时间线</text>
+      <rect x="238" y="60" width="58" height="8" rx="4" fill="#D6E9FF"/>
+      <rect x="238" y="60" width="38" height="8" rx="4" fill="#2F7DFF"/>
+    </g>
+
+    <g transform="translate(348 340)">
+      <rect x="0" y="0" width="324" height="128" rx="32" fill="#172235"/>
+      <text x="24" y="34" class="small white">贾维斯 · 推荐</text>
+      <text x="24" y="68" class="h2 white">方向一：让主角先输一局</text>
+      <text x="24" y="98" class="small white" opacity="0.78">用失败制造人物成长钩子，适合长篇留悬念。</text>
+      <rect x="242" y="24" width="58" height="28" rx="14" fill="#FFFFFF" fill-opacity="0.14"/>
+      <text x="257" y="43" class="tiny white">选择</text>
+    </g>
+
+    <g transform="translate(348 486)">
+      <rect x="0" y="0" width="154" height="142" rx="30" fill="#FFFFFF" fill-opacity="0.72" stroke="#FFFFFF"/>
+      <text x="20" y="34" class="small">十章流程</text>
+      <text x="20" y="66" class="h2">6 / 10</text>
+      <path d="M22 94H132" stroke="#E5EDF7" stroke-width="8" stroke-linecap="round"/>
+      <path d="M22 94H88" stroke="#2F7DFF" stroke-width="8" stroke-linecap="round"/>
+      <text x="20" y="122" class="tiny">下一步：候选稿确认</text>
+
+      <rect x="170" y="0" width="154" height="142" rx="30" fill="#FFF8EF" fill-opacity="0.88" stroke="#FFFFFF"/>
+      <text x="190" y="34" class="small">资料更新</text>
+      <text x="190" y="66" class="h2">新增 3</text>
+      <text x="190" y="94" class="tiny">人物状态 · 伏笔 · 时间线</text>
+      <circle cx="284" cy="38" r="16" fill="#FFCF8A"/>
+    </g>
+
+    <g transform="translate(348 650)">
+      <rect x="0" y="0" width="324" height="186" rx="34" fill="#FFFFFF" fill-opacity="0.72" stroke="#FFFFFF"/>
+      <text x="24" y="36" class="small">正文手稿</text>
+      <text x="24" y="68" class="h2">他第一次意识到，胜利不是天赋，</text>
+      <text x="24" y="96" class="h2">而是一种被迫学会的耐心。</text>
+      <rect x="24" y="126" width="276" height="1" fill="#E8EEF6"/>
+      <text x="24" y="156" class="tiny">保存于 10:05 · 当前 1,248 字</text>
+    </g>
+
+    <g transform="translate(348 872)">
+      <rect x="0" y="0" width="324" height="74" rx="28" fill="#FFFFFF" fill-opacity="0.78" stroke="#FFFFFF"/>
+      <circle cx="44" cy="37" r="16" fill="#172235"/>
+      <circle cx="115" cy="37" r="16" fill="#D8EAFE"/>
+      <circle cx="186" cy="37" r="16" fill="#D8EAFE"/>
+      <circle cx="257" cy="37" r="16" fill="#D8EAFE"/>
+      <text x="35" y="62" class="tiny">AI</text>
+      <text x="102" y="62" class="tiny">正文</text>
+      <text x="173" y="62" class="tiny">流程</text>
+      <text x="246" y="62" class="tiny">我的</text>
+    </g>
+  </g>
+</svg>

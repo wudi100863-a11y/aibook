@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1120" viewBox="0 0 1800 1120">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f7f8fb"/>
+      <stop offset="1" stop-color="#eef3f4"/>
+    </linearGradient>
+    <filter id="shadow" x="-6%" y="-6%" width="112%" height="112%">
+      <feDropShadow dx="0" dy="18" stdDeviation="24" flood-color="#1d2b3a" flood-opacity="0.10"/>
+    </filter>
+    <filter id="soft" x="-8%" y="-8%" width="116%" height="116%">
+      <feDropShadow dx="0" dy="8" stdDeviation="12" flood-color="#1d2b3a" flood-opacity="0.08"/>
+    </filter>
+    <style>
+      .title { font: 700 34px -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", sans-serif; fill: #171a1f; }
+      .subtitle { font: 400 15px -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", sans-serif; fill: #747b86; }
+      .label { font: 700 11px -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", sans-serif; letter-spacing: 1.4px; fill: #8a929d; }
+      .h1 { font: 700 26px -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", sans-serif; fill: #171a1f; }
+      .h2 { font: 700 17px -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", sans-serif; fill: #171a1f; }
+      .body { font: 400 14px -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", sans-serif; fill: #374151; }
+      .small { font: 400 12px -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", sans-serif; fill: #747b86; }
+      .white { font: 700 13px -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", sans-serif; fill: #ffffff; }
+      .panel { fill: rgba(255,255,255,0.88); stroke: #dfe4ea; stroke-width: 1; filter: url(#shadow); }
+      .card { fill: #ffffff; stroke: #e1e6ed; stroke-width: 1; filter: url(#soft); }
+      .muted { fill: #f3f5f8; stroke: #e1e6ed; stroke-width: 1; }
+      .line { stroke: #e1e6ed; stroke-width: 1; }
+      .accent { fill: #0a84ff; }
+      .accent-soft { fill: #e7f1ff; }
+      .danger-soft { fill: #fff5f5; stroke: #ffd6d6; stroke-width: 1; }
+      .icon { fill: none; stroke: #6b7280; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+      .icon-blue { fill: none; stroke: #0a84ff; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+    </style>
+  </defs>
+
+  <rect width="1800" height="1120" fill="url(#bg)"/>
+  <text x="80" y="72" class="title">Web / 登录注册与首次项目向导</text>
+  <text x="82" y="104" class="subtitle">补齐 Web 端入口闭环：邀请制登录注册、错误状态、创建第一个小说项目。</text>
+
+  <!-- Auth screen -->
+  <rect x="80" y="150" width="800" height="840" rx="24" class="panel"/>
+  <text x="120" y="196" class="label">AUTH / INVITATION</text>
+  <rect x="120" y="226" width="720" height="706" rx="22" fill="#ffffff" stroke="#e1e6ed" filter="url(#shadow)"/>
+  <rect x="120" y="226" width="338" height="706" rx="22" fill="#f8fafc"/>
+  <circle cx="284" cy="390" r="62" class="accent-soft"/>
+  <path d="M252 386c22-19 43-19 64 0v18c-22-17-43-17-64 0v-18Z" class="icon-blue"/>
+  <path d="M252 354c22-19 43-19 64 0v18c-22-17-43-17-64 0v-18Z" class="icon-blue"/>
+  <text x="176" y="508" class="h1">邀请制创作工作台</text>
+  <text x="176" y="546" class="body">从一句创意开始，和 AI 一起搭建长篇小说资料库、章节工程和正文候选稿。</text>
+  <rect x="176" y="610" width="218" height="42" rx="21" class="accent-soft"/>
+  <text x="204" y="637" class="small">AI 对话 · 资料库 · 候选稿确认</text>
+
+  <text x="506" y="294" class="label">账户</text>
+  <text x="506" y="330" class="h1">登录工作台</text>
+  <rect x="506" y="372" width="284" height="48" rx="14" class="muted"/>
+  <text x="528" y="402" class="small">邮箱 admin@example.com</text>
+  <rect x="506" y="438" width="284" height="48" rx="14" class="muted"/>
+  <text x="528" y="468" class="small">密码 password</text>
+  <rect x="506" y="506" width="284" height="48" rx="14" class="accent"/>
+  <text x="606" y="536" class="white">进入工作台</text>
+  <rect x="506" y="574" width="284" height="44" rx="14" fill="#ffffff" stroke="#e1e6ed"/>
+  <text x="586" y="602" class="body">邀请码注册</text>
+  <rect x="506" y="650" width="284" height="58" rx="16" class="danger-soft"/>
+  <text x="528" y="680" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif" font-size="13" fill="#a43f3f">邮箱或密码不正确，请检查后重试。</text>
+  <text x="506" y="764" class="small">注册模式额外显示：昵称、邀请码字段；按钮文案改为“创建账户”。</text>
+
+  <!-- Onboarding wizard -->
+  <rect x="920" y="150" width="800" height="840" rx="24" class="panel"/>
+  <text x="960" y="196" class="label">FIRST PROJECT WIZARD</text>
+  <text x="960" y="232" class="h1">创建第一个小说项目</text>
+  <text x="960" y="260" class="subtitle">从最少字段开始，保持 KISS；可选让 AI 帮用户扩写设定。</text>
+
+  <rect x="960" y="306" width="720" height="586" rx="22" class="card"/>
+  <rect x="1000" y="346" width="640" height="56" rx="18" class="accent-soft"/>
+  <text x="1024" y="380" class="body">步骤 1 / 3：核心创意</text>
+  <rect x="1000" y="438" width="300" height="52" rx="16" class="muted"/>
+  <text x="1024" y="470" class="small">项目名称，例如：乱世风起黄天戈</text>
+  <rect x="1320" y="438" width="320" height="52" rx="16" class="muted"/>
+  <text x="1344" y="470" class="small">目标字数，例如：1000000</text>
+  <rect x="1000" y="514" width="640" height="112" rx="18" class="muted"/>
+  <text x="1024" y="550" class="small">一句话创意</text>
+  <text x="1024" y="584" class="body">旧县尉之子在雨夜得到黄天符，被卷入乱世起兵。</text>
+  <rect x="1000" y="650" width="640" height="96" rx="18" class="muted"/>
+  <text x="1024" y="684" class="small">风格手册与禁忌，可暂时留空</text>
+  <text x="1024" y="718" class="body">偏热血连载，避免解释过多，章节结尾保留钩子。</text>
+  <rect x="1000" y="780" width="156" height="48" rx="16" fill="#ffffff" stroke="#e1e6ed"/>
+  <text x="1042" y="810" class="body">跳过</text>
+  <rect x="1172" y="780" width="202" height="48" rx="16" class="accent-soft"/>
+  <text x="1208" y="810" class="body">让 AI 帮我扩写</text>
+  <rect x="1390" y="780" width="250" height="48" rx="16" class="accent"/>
+  <text x="1454" y="810" class="white">创建并进入工作台</text>
+
+  <rect x="960" y="918" width="720" height="48" rx="16" fill="#ffffff" stroke="#e1e6ed"/>
+  <text x="984" y="948" class="small">后续步骤建议：2. 生成第一批人物/设定；3. 生成第一卷目录草案。</text>
+</svg>

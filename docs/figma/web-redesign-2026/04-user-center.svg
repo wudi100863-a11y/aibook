@@ -1,0 +1,60 @@
+<svg width="1440" height="1024" viewBox="0 0 1440 1024" fill="none" xmlns="http://www.w3.org/2000/svg">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1440" y2="1024"><stop stop-color="#F8FCFF"/><stop offset=".55" stop-color="#EEF7FF"/><stop offset="1" stop-color="#FFF8EF"/></linearGradient>
+<filter id="s" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="20" stdDeviation="26" flood-color="#17324D" flood-opacity=".10"/></filter>
+<style>.display{font-family:"PingFang SC","Microsoft YaHei",sans-serif;font-size:42px;font-weight:900;fill:#152033}.title{font-family:"PingFang SC","Microsoft YaHei",sans-serif;font-size:26px;font-weight:850;fill:#152033}.h2{font-family:"PingFang SC","Microsoft YaHei",sans-serif;font-size:20px;font-weight:850;fill:#152033}.body{font-family:"PingFang SC","Microsoft YaHei",sans-serif;font-size:15px;font-weight:500;fill:#52657D}.small{font-family:"PingFang SC","Microsoft YaHei",sans-serif;font-size:13px;font-weight:750;fill:#74859C}.tiny{font-family:"PingFang SC","Microsoft YaHei",sans-serif;font-size:11px;font-weight:750;fill:#8291A5}.blue{fill:#2F73FF}.white{fill:#fff}</style>
+</defs>
+<rect width="1440" height="1024" fill="url(#bg)"/>
+<path d="M0 0H336V1024H0V0Z" fill="#FFFFFF" fill-opacity=".46"/>
+<g transform="translate(40 42)">
+<circle cx="24" cy="24" r="18" fill="#172235"/>
+<text x="58" y="32" class="h2">墨境 AI</text>
+<rect y="110" width="244" height="54" rx="27" fill="#172235"/><text x="36" y="144" class="small white">用户中心</text>
+<text x="36" y="216" class="body">我的作品</text>
+<text x="36" y="270" class="body">会员与额度</text>
+<text x="36" y="324" class="body">Skill 技能库</text>
+<text x="36" y="378" class="body">用量流水</text>
+<text x="36" y="432" class="body">订单记录</text>
+<rect y="780" width="244" height="96" rx="30" fill="#EAF4FF"/>
+<text x="28" y="818" class="small blue">版本</text><text x="28" y="850" class="h2">v1.0.8</text>
+</g>
+
+<g transform="translate(380 56)">
+<text y="48" class="display">无敌，今天继续写第 3 章吗？</text>
+<text y="84" class="body">会员、额度、作品、Skill 和用量都放在这里，工作台保持纯粹。</text>
+</g>
+
+<g filter="url(#s)" transform="translate(380 174)">
+<rect width="968" height="178" rx="42" fill="#172235"/>
+<circle cx="72" cy="72" r="38" fill="#DDEBFF"/>
+<text x="132" y="70" class="title white">高级会员</text>
+<text x="132" y="106" class="small white" opacity=".76">到期时间：2026-06-28 · 本月连续创作 7 天</text>
+<rect x="642" y="42" width="250" height="18" rx="9" fill="#FFFFFF" fill-opacity=".18"/>
+<rect x="642" y="42" width="172" height="18" rx="9" fill="#66C8FF"/>
+<text x="642" y="96" class="h2 white">剩余 157,200 字</text>
+<text x="642" y="124" class="tiny white" opacity=".72">会员额度 + 永久额度包</text>
+</g>
+
+<g transform="translate(380 384)">
+<g filter="url(#s)"><rect width="224" height="154" rx="34" fill="#FFFFFF" fill-opacity=".72" stroke="#FFFFFF"/><text x="28" y="46" class="small blue">本月已用</text><text x="28" y="90" class="title">42,800</text><text x="28" y="122" class="tiny">生成字数</text></g>
+<g filter="url(#s)" transform="translate(248 0)"><rect width="224" height="154" rx="34" fill="#EAF4FF"/><text x="28" y="46" class="small blue">作品</text><text x="28" y="90" class="title">6 本</text><text x="28" y="122" class="tiny">最近：赤壁无名</text></g>
+<g filter="url(#s)" transform="translate(496 0)"><rect width="224" height="154" rx="34" fill="#FFF3E5"/><text x="28" y="46" class="small">Skill</text><text x="28" y="90" class="title">14 个</text><text x="28" y="122" class="tiny">2 个待审核</text></g>
+<g filter="url(#s)" transform="translate(744 0)"><rect width="224" height="154" rx="34" fill="#EDF9F3"/><text x="28" y="46" class="small">创作者收益</text><text x="28" y="90" class="title">86.20</text><text x="28" y="122" class="tiny">可提交提现</text></g>
+</g>
+
+<g filter="url(#s)" transform="translate(380 580)">
+<rect width="604" height="304" rx="42" fill="#FFFFFF" fill-opacity=".68" stroke="#FFFFFF"/>
+<text x="34" y="54" class="title">个人作品</text>
+<rect x="34" y="92" width="536" height="72" rx="26" fill="#F7FBFF"/><text x="62" y="126" class="h2">赤壁无名</text><text x="62" y="150" class="tiny">第 3 章 · 10章向导 60% · 最近 2 分钟前</text><text x="492" y="136" class="small blue">进入</text>
+<rect x="34" y="184" width="536" height="72" rx="26" fill="#FFF8EF"/><text x="62" y="218" class="h2">镜海旧梦</text><text x="62" y="242" class="tiny">世界观阶段 · 20章章纲待确认</text><text x="492" y="228" class="small blue">进入</text>
+</g>
+
+<g filter="url(#s)" transform="translate(1012 580)">
+<rect width="336" height="304" rx="42" fill="#FFFFFF" fill-opacity=".68" stroke="#FFFFFF"/>
+<text x="30" y="54" class="title">用量流水</text>
+<text x="30" y="104" class="small">第 3 章候选稿</text><text x="236" y="104" class="small blue">-1,246 字</text>
+<text x="30" y="152" class="small">章节摘要</text><text x="236" y="152" class="small blue">-318 字</text>
+<text x="30" y="200" class="small">失败任务退款</text><text x="236" y="200" class="small">+0 字</text>
+<rect x="30" y="238" width="276" height="44" rx="22" fill="#172235"/><text x="120" y="266" class="small white">查看全部</text>
+</g>
+</svg>

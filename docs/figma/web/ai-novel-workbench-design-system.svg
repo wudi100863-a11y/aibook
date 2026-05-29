@@ -1,0 +1,150 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1400" viewBox="0 0 1600 1400">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f7f8fb"/>
+      <stop offset="1" stop-color="#eef3f4"/>
+    </linearGradient>
+    <filter id="shadow" x="-6%" y="-6%" width="112%" height="112%">
+      <feDropShadow dx="0" dy="16" stdDeviation="22" flood-color="#1d2b3a" flood-opacity="0.10"/>
+    </filter>
+    <filter id="soft" x="-8%" y="-8%" width="116%" height="116%">
+      <feDropShadow dx="0" dy="7" stdDeviation="12" flood-color="#1d2b3a" flood-opacity="0.08"/>
+    </filter>
+    <style>
+      .title { font: 700 34px -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", sans-serif; fill: #171a1f; }
+      .subtitle { font: 400 15px -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", sans-serif; fill: #747b86; }
+      .label { font: 700 11px -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", sans-serif; letter-spacing: 1.4px; fill: #8a929d; }
+      .h1 { font: 700 22px -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", sans-serif; fill: #171a1f; }
+      .h2 { font: 700 16px -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", sans-serif; fill: #171a1f; }
+      .body { font: 400 14px -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", sans-serif; fill: #374151; }
+      .small { font: 400 12px -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", sans-serif; fill: #747b86; }
+      .strong-small { font: 700 12px -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", sans-serif; fill: #374151; }
+      .white { font: 700 13px -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", sans-serif; fill: #ffffff; }
+      .panel { fill: rgba(255,255,255,0.88); stroke: #dfe4ea; stroke-width: 1; filter: url(#shadow); }
+      .card { fill: #ffffff; stroke: #e1e6ed; stroke-width: 1; filter: url(#soft); }
+      .line { stroke: #e1e6ed; stroke-width: 1; }
+      .pill { fill: #f6f8fb; stroke: #e1e6ed; stroke-width: 1; }
+      .accent { fill: #0a84ff; }
+      .accent-soft { fill: #e7f1ff; }
+      .success { fill: #30a46c; }
+      .danger { fill: #d84a4a; }
+      .icon { fill: none; stroke: #6b7280; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+      .icon-white { fill: none; stroke: #ffffff; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+    </style>
+  </defs>
+
+  <rect width="1600" height="1400" fill="url(#bg)"/>
+  <text x="80" y="72" class="title">AI 小说工作台 / 组件与设计系统页</text>
+  <text x="82" y="104" class="subtitle">用于导入 Figma 后拆组件：Chapter Editor、按钮、表单、弹窗、气泡、色彩 token。</text>
+
+  <!-- Chapter Editor -->
+  <rect x="80" y="140" width="920" height="650" rx="22" class="panel"/>
+  <text x="112" y="182" class="label">CHAPTER EDITOR</text>
+  <text x="112" y="216" class="h1">正文编辑区 / 写作模式独立第六区</text>
+  <text x="112" y="242" class="subtitle">大文本输入、章节列表、摘要和导出动作集中在这里，避免挤压 AI 对话。</text>
+  <rect x="112" y="274" width="198" height="468" rx="18" fill="#f8fafc" stroke="#e1e6ed"/>
+  <text x="136" y="310" class="label">章节</text>
+  <rect x="136" y="332" width="150" height="56" rx="14" fill="#ffffff" stroke="#c9dfff" filter="url(#soft)"/>
+  <text x="154" y="358" class="strong-small">第一章 雨夜起兵</text>
+  <text x="154" y="378" class="small">1,842 字</text>
+  <rect x="136" y="400" width="150" height="56" rx="14" fill="#ffffff" stroke="#e1e6ed"/>
+  <text x="154" y="426" class="strong-small">第二章 黄符</text>
+  <text x="154" y="446" class="small">0 字</text>
+  <rect x="136" y="468" width="150" height="56" rx="14" fill="#ffffff" stroke="#e1e6ed"/>
+  <text x="154" y="494" class="strong-small">第三章 山雨</text>
+  <text x="154" y="514" class="small">0 字</text>
+  <rect x="136" y="652" width="68" height="38" rx="12" class="pill"/>
+  <text x="158" y="676" class="strong-small">TXT</text>
+  <rect x="218" y="652" width="68" height="38" rx="12" class="pill"/>
+  <text x="240" y="676" class="strong-small">MD</text>
+
+  <rect x="336" y="274" width="632" height="468" rx="18" fill="#ffffff" stroke="#e1e6ed" filter="url(#soft)"/>
+  <text x="368" y="322" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif" font-size="26" font-weight="700" fill="#171a1f">第一章：雨夜起兵</text>
+  <line x1="368" y1="348" x2="936" y2="348" class="line"/>
+  <text x="368" y="392" class="body">小河往年还能养鱼，如今只剩泥。</text>
+  <text x="368" y="430" class="body">林照踩在河滩上，听见背后有人压低嗓音喊他的名。雨线从破庙檐角落下来，像无数根银针。</text>
+  <text x="368" y="468" class="body">他回头时，黄天符在怀里亮了一瞬。那光并不刺眼，却让每个人都停住了呼吸。</text>
+  <text x="368" y="506" class="body">“你若再往前走一步，”旧友说，“今夜之后，我们就不是一路人了。”</text>
+  <rect x="368" y="584" width="568" height="112" rx="16" fill="#f8fafc" stroke="#e1e6ed"/>
+  <text x="392" y="618" class="label">章节摘要</text>
+  <text x="392" y="652" class="small">雨夜中，林照第一次看见黄天符发光；旧友背叛埋下第一卷反转线。</text>
+
+  <!-- Tokens -->
+  <rect x="1040" y="140" width="480" height="320" rx="22" class="panel"/>
+  <text x="1072" y="182" class="label">COLOR TOKENS</text>
+  <text x="1072" y="216" class="h1">Apple-like 低噪声色彩</text>
+  <g>
+    <rect x="1072" y="248" width="72" height="56" rx="14" fill="#f7f8fb" stroke="#dfe4ea"/>
+    <text x="1160" y="282" class="body">Background / #F7F8FB</text>
+    <rect x="1072" y="316" width="72" height="56" rx="14" fill="#ffffff" stroke="#dfe4ea"/>
+    <text x="1160" y="350" class="body">Surface / #FFFFFF</text>
+    <rect x="1072" y="384" width="72" height="56" rx="14" fill="#0a84ff"/>
+    <text x="1160" y="418" class="body">Accent / #0A84FF</text>
+    <rect x="1308" y="248" width="72" height="56" rx="14" fill="#171a1f"/>
+    <text x="1396" y="282" class="body">Text / #171A1F</text>
+    <rect x="1308" y="316" width="72" height="56" rx="14" fill="#e1e6ed"/>
+    <text x="1396" y="350" class="body">Border / #E1E6ED</text>
+    <rect x="1308" y="384" width="72" height="56" rx="14" fill="#d84a4a"/>
+    <text x="1396" y="418" class="body">Danger</text>
+  </g>
+
+  <!-- Buttons -->
+  <rect x="1040" y="500" width="480" height="300" rx="22" class="panel"/>
+  <text x="1072" y="542" class="label">BUTTONS</text>
+  <text x="1072" y="576" class="h1">按钮状态</text>
+  <rect x="1072" y="612" width="128" height="44" rx="14" class="accent"/>
+  <text x="1112" y="639" class="white">追加正文</text>
+  <rect x="1216" y="612" width="128" height="44" rx="14" fill="#ffffff" stroke="#e1e6ed"/>
+  <text x="1256" y="639" class="strong-small">替换正文</text>
+  <rect x="1360" y="612" width="96" height="44" rx="14" fill="#fff5f5" stroke="#ffd6d6"/>
+  <text x="1392" y="639" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif" font-size="12" font-weight="700" fill="#d84a4a">丢弃</text>
+  <rect x="1072" y="684" width="44" height="44" rx="14" fill="#ffffff" stroke="#e1e6ed"/>
+  <path d="M1094 696v20M1084 706h20" class="icon"/>
+  <rect x="1132" y="684" width="44" height="44" rx="14" class="accent"/>
+  <path d="M1144 706h16M1156 694l12 12-12 12" class="icon-white"/>
+  <rect x="1200" y="684" width="220" height="44" rx="14" fill="#f3f5f8" stroke="#e1e6ed"/>
+  <rect x="1206" y="690" width="102" height="32" rx="10" fill="#ffffff" filter="url(#soft)"/>
+  <text x="1234" y="711" class="strong-small">AI 创作</text>
+  <text x="1336" y="711" class="small">写作编辑</text>
+
+  <!-- Forms and dialogs -->
+  <rect x="80" y="840" width="690" height="460" rx="22" class="panel"/>
+  <text x="112" y="882" class="label">FORMS + DRAWER</text>
+  <text x="112" y="916" class="h1">右侧抽屉 / 项目设置</text>
+  <rect x="112" y="952" width="308" height="48" rx="14" fill="#ffffff" stroke="#e1e6ed"/>
+  <text x="136" y="981" class="small">项目名称</text>
+  <rect x="112" y="1020" width="308" height="110" rx="14" fill="#ffffff" stroke="#e1e6ed"/>
+  <text x="136" y="1052" class="small">创意与卖点</text>
+  <text x="136" y="1082" class="body">旧县尉之子在雨夜获得黄天符...</text>
+  <rect x="112" y="1152" width="144" height="44" rx="14" class="accent"/>
+  <text x="148" y="1179" class="white">保存设置</text>
+  <rect x="272" y="1152" width="112" height="44" rx="14" fill="#ffffff" stroke="#e1e6ed"/>
+  <text x="304" y="1179" class="strong-small">取消</text>
+
+  <rect x="462" y="922" width="260" height="330" rx="18" fill="#ffffff" stroke="#e1e6ed" filter="url(#soft)"/>
+  <text x="486" y="962" class="h2">新增资料</text>
+  <text x="486" y="986" class="small">抽屉从右侧进入，遮罩轻量。</text>
+  <rect x="486" y="1020" width="212" height="44" rx="14" fill="#f8fafc" stroke="#e1e6ed"/>
+  <text x="506" y="1048" class="small">类型：人物</text>
+  <rect x="486" y="1080" width="212" height="44" rx="14" fill="#f8fafc" stroke="#e1e6ed"/>
+  <text x="506" y="1108" class="small">名称：林照</text>
+  <rect x="486" y="1140" width="212" height="70" rx="14" fill="#f8fafc" stroke="#e1e6ed"/>
+  <text x="506" y="1170" class="small">摘要...</text>
+
+  <!-- Bubbles and confirm modal -->
+  <rect x="810" y="840" width="710" height="460" rx="22" class="panel"/>
+  <text x="842" y="882" class="label">BUBBLES + CONFIRM MODAL</text>
+  <text x="842" y="916" class="h1">气泡 UI 与高影响确认</text>
+  <rect x="1130" y="952" width="320" height="74" rx="24" fill="#0a84ff" filter="url(#soft)"/>
+  <text x="1160" y="996" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif" font-size="15" fill="#ffffff">帮我生成一个更有爽点的推进方案。</text>
+  <rect x="842" y="1050" width="420" height="96" rx="24" fill="#ffffff" stroke="#e1e6ed" filter="url(#soft)"/>
+  <text x="872" y="1086" class="small">贾维斯</text>
+  <text x="872" y="1120" class="body">可以，建议让黄天符先救命，再带出旧友背叛。</text>
+  <rect x="842" y="1180" width="340" height="82" rx="20" fill="#ffffff" stroke="#e1e6ed" filter="url(#soft)"/>
+  <text x="872" y="1215" class="h2">确认替换正文？</text>
+  <text x="872" y="1242" class="small">此操作会用候选稿覆盖当前章节正文。</text>
+  <rect x="1198" y="1180" width="112" height="40" rx="14" fill="#fff5f5" stroke="#ffd6d6"/>
+  <text x="1230" y="1205" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif" font-size="12" font-weight="700" fill="#d84a4a">确认替换</text>
+  <rect x="1324" y="1180" width="92" height="40" rx="14" fill="#ffffff" stroke="#e1e6ed"/>
+  <text x="1354" y="1205" class="strong-small">取消</text>
+</svg>

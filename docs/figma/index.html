@@ -1,0 +1,302 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>墨境 AI 设计稿总览</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --ink: #142033;
+      --muted: #6f8095;
+      --blue: #2f73ff;
+      --line: rgba(255, 255, 255, 0.74);
+      --glass: rgba(255, 255, 255, 0.68);
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      font-family: "PingFang SC", "Microsoft YaHei", system-ui, sans-serif;
+      color: var(--ink);
+      background:
+        radial-gradient(circle at 12% 10%, rgba(102, 200, 255, 0.42), transparent 34rem),
+        radial-gradient(circle at 92% 18%, rgba(255, 224, 186, 0.48), transparent 30rem),
+        linear-gradient(145deg, #fbfdff 0%, #edf6ff 54%, #fff8ef 100%);
+    }
+
+    main {
+      width: min(1220px, calc(100vw - 48px));
+      margin: 0 auto;
+      padding: 56px 0 70px;
+    }
+
+    header {
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 24px;
+      margin-bottom: 32px;
+    }
+
+    h1 {
+      margin: 0;
+      font-size: clamp(34px, 5vw, 66px);
+      line-height: 1.04;
+      letter-spacing: 0;
+    }
+
+    p {
+      max-width: 720px;
+      margin: 14px 0 0;
+      color: var(--muted);
+      font-size: 15px;
+      line-height: 1.8;
+    }
+
+    .version {
+      flex: 0 0 auto;
+      padding: 10px 16px;
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      background: var(--glass);
+      color: var(--blue);
+      font-size: 13px;
+      font-weight: 800;
+      backdrop-filter: blur(18px);
+    }
+
+    .groups {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 28px;
+    }
+
+    .group {
+      position: relative;
+      overflow: hidden;
+      min-height: 520px;
+      padding: 28px;
+      border: 1px solid var(--line);
+      border-radius: 42px;
+      background: rgba(255, 255, 255, 0.56);
+      box-shadow: 0 26px 70px rgba(25, 48, 76, 0.13);
+      backdrop-filter: blur(20px);
+    }
+
+    .group.dark {
+      color: #fff;
+      background: #172235;
+    }
+
+    .group h2 {
+      margin: 0;
+      font-size: 30px;
+      letter-spacing: 0;
+    }
+
+    .group p {
+      color: inherit;
+      opacity: 0.72;
+    }
+
+    .meta {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin: 22px 0 26px;
+    }
+
+    .pill {
+      padding: 8px 12px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.62);
+      color: var(--blue);
+      font-size: 12px;
+      font-weight: 800;
+    }
+
+    .dark .pill {
+      background: rgba(255, 255, 255, 0.14);
+      color: #fff;
+    }
+
+    .preview {
+      display: grid;
+      gap: 12px;
+      margin-bottom: 26px;
+    }
+
+    .web-preview {
+      grid-template-columns: 1.2fr 0.8fr;
+    }
+
+    .app-preview {
+      grid-template-columns: repeat(3, 1fr);
+      align-items: end;
+    }
+
+    .shot {
+      overflow: hidden;
+      border-radius: 24px;
+      background: #f8fbff;
+      box-shadow: 0 18px 36px rgba(18, 33, 55, 0.16);
+    }
+
+    .shot img {
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .web-main {
+      aspect-ratio: 1440 / 1024;
+    }
+
+    .web-side {
+      aspect-ratio: 1440 / 1024;
+      align-self: center;
+      transform: translateY(28px);
+    }
+
+    .phone {
+      aspect-ratio: 430 / 932;
+      border-radius: 28px;
+    }
+
+    .phone:nth-child(2) {
+      transform: translateY(-22px);
+    }
+
+    .actions {
+      display: flex;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    a {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 44px;
+      padding: 0 18px;
+      border-radius: 22px;
+      color: var(--blue);
+      background: rgba(255, 255, 255, 0.72);
+      text-decoration: none;
+      font-size: 13px;
+      font-weight: 850;
+    }
+
+    .primary {
+      color: #fff;
+      background: #172235;
+    }
+
+    .dark .primary {
+      color: #172235;
+      background: #fff;
+    }
+
+    .dark a:not(.primary) {
+      color: #fff;
+      background: rgba(255, 255, 255, 0.14);
+    }
+
+    .notes {
+      margin-top: 28px;
+      padding: 22px 26px;
+      border: 1px solid var(--line);
+      border-radius: 30px;
+      background: rgba(255, 255, 255, 0.52);
+      color: var(--muted);
+      font-size: 13px;
+      line-height: 1.8;
+    }
+
+    @media (max-width: 900px) {
+      main {
+        width: min(520px, calc(100vw - 28px));
+        padding-top: 30px;
+      }
+
+      header {
+        display: block;
+      }
+
+      .version {
+        display: inline-flex;
+        margin-top: 18px;
+      }
+
+      .groups {
+        display: block;
+      }
+
+      .group {
+        min-height: auto;
+        margin-bottom: 24px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <div>
+        <h1>墨境 AI 设计稿总览</h1>
+        <p>按平台分组管理：Web 端用于桌面官网、工作台、用户中心和后台；App 端用于移动端五个核心页面。</p>
+      </div>
+      <div class="version">v1.0.8 · 2026 redesign</div>
+    </header>
+
+    <section class="groups">
+      <article class="group">
+        <h2>Web 端</h2>
+        <p>桌面产品设计，覆盖官网首页、AI 工作台、正文写作、用户中心、后台总览。</p>
+        <div class="meta">
+          <span class="pill">1440 x 1024</span>
+          <span class="pill">桌面 SaaS</span>
+          <span class="pill">Bento + Glass</span>
+        </div>
+        <div class="preview web-preview">
+          <div class="shot web-main"><img src="./web-redesign-2026/02-ai-workspace.svg" alt="Web AI 工作台"></div>
+          <div class="shot web-side"><img src="./web-redesign-2026/04-user-center.svg" alt="Web 用户中心"></div>
+        </div>
+        <div class="actions">
+          <a class="primary" href="./web-redesign-2026/index.html">打开 Web 分组</a>
+          <a href="./web-redesign-2026/README.md">查看说明</a>
+        </div>
+      </article>
+
+      <article class="group dark">
+        <h2>App 移动端</h2>
+        <p>真实手机 App 拆分页，覆盖 AI、正文、流程、资料、我的，不做官网海报感。</p>
+        <div class="meta">
+          <span class="pill">430 x 932</span>
+          <span class="pill">移动端五 Tab</span>
+          <span class="pill">专注写作</span>
+        </div>
+        <div class="preview app-preview">
+          <div class="shot phone"><img src="./mobile-redesign/01-ai-create.svg" alt="App AI 创作"></div>
+          <div class="shot phone"><img src="./mobile-redesign/03-workflow.svg" alt="App 十章流程"></div>
+          <div class="shot phone"><img src="./mobile-redesign/05-profile.svg" alt="App 我的"></div>
+        </div>
+        <div class="actions">
+          <a class="primary" href="./mobile-redesign/index.html">打开 App 分组</a>
+          <a href="./mobile-redesign/README.md">查看说明</a>
+        </div>
+      </article>
+    </section>
+
+    <section class="notes">
+      建议落地顺序：先 Web 工作台，再 App 五 Tab；先解决 AI 对话、正文写作、任务反馈和候选稿确认，再统一用户中心和后台。SVG 可直接拖入 Figma，预览页只负责分组展示。
+    </section>
+  </main>
+</body>
+</html>

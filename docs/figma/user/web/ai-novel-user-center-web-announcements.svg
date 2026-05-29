@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="1024" viewBox="0 0 1440 1024">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f7f8fb"/>
+      <stop offset="1" stop-color="#eef3f4"/>
+    </linearGradient>
+    <filter id="shadow" x="-8%" y="-8%" width="116%" height="116%">
+      <feDropShadow dx="0" dy="14" stdDeviation="22" flood-color="#1d2b3a" flood-opacity="0.10"/>
+    </filter>
+    <style>
+      .screen { fill: url(#bg); }
+      .panel { fill: rgba(255,255,255,0.9); stroke: #dfe4ea; stroke-width: 1; filter: url(#shadow); }
+      .card { fill: #ffffff; stroke: #e1e6ed; stroke-width: 1; filter: url(#shadow); }
+      .plain { fill: #ffffff; stroke: #e1e6ed; stroke-width: 1; }
+      .subtle { fill: #f3f5f8; stroke: #e1e6ed; stroke-width: 1; }
+      .softBlue { fill: #e7f1ff; stroke: #c9dfff; stroke-width: 1; }
+      .softRed { fill: #fff5f5; stroke: #ffd6d6; stroke-width: 1; }
+      .accent { fill: #0a84ff; }
+      .line { stroke: #e1e6ed; stroke-width: 1; }
+      .h1 { font: 700 28px -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", sans-serif; fill: #171a1f; }
+      .h2 { font: 700 20px -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", sans-serif; fill: #171a1f; }
+      .h3 { font: 700 16px -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", sans-serif; fill: #171a1f; }
+      .body { font: 400 14px -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", sans-serif; fill: #374151; }
+      .muted { font: 400 13px -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", sans-serif; fill: #747b86; }
+      .strong { font: 700 12px -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", sans-serif; fill: #374151; }
+      .white { font: 700 13px -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", sans-serif; fill: #ffffff; }
+    </style>
+  </defs>
+  <rect width="1440" height="1024" class="screen"/>
+  <rect x="32" y="32" width="1376" height="960" rx="24" class="panel"/>
+  <rect x="64" y="64" width="1312" height="118" rx="24" class="card"/>
+  <text x="100" y="114" class="h1">公告内容</text>
+  <text x="100" y="148" class="body">系统公告、功能更新、维护提示和活动通知。</text>
+  <rect x="64" y="220" width="456" height="740" rx="24" class="card"/>
+  <text x="100" y="268" class="h2">公告列表</text>
+  <rect x="100" y="306" width="360" height="104" rx="18" class="softBlue"/>
+  <text x="128" y="346" class="h3">重要：模型服务维护通知</text>
+  <text x="128" y="374" class="muted">今天 09:30 · 影响 AI 生成速度</text>
+  <rect x="100" y="434" width="360" height="104" rx="18" class="plain"/>
+  <text x="128" y="474" class="h3">版本更新 2.4.0</text>
+  <text x="128" y="502" class="muted">新增伏笔检查和摘要导出</text>
+  <rect x="100" y="562" width="360" height="122" rx="18" class="plain"/>
+  <text x="128" y="602" class="h3">超长标题换行示例公告</text>
+  <text x="128" y="630" class="muted">当公告标题特别长时，第二行继续展示，</text>
+  <text x="128" y="654" class="muted">不遮挡右侧状态与入口。</text>
+  <rect x="100" y="708" width="360" height="104" rx="18" class="plain"/>
+  <text x="128" y="748" class="h3">热门小说榜单规则调整</text>
+  <text x="128" y="776" class="muted">阅读热度算法加入收藏权重</text>
+  <rect x="560" y="220" width="816" height="740" rx="24" class="card"/>
+  <rect x="600" y="260" width="96" height="34" rx="17" class="softRed"/>
+  <text x="628" y="282" class="strong">重要</text>
+  <text x="600" y="344" class="h1">模型服务维护通知</text>
+  <text x="600" y="380" class="muted">发布时间：2026-05-26 09:30 · 预计影响 30 分钟</text>
+  <line x1="600" y1="418" x2="1322" y2="418" class="line"/>
+  <text x="600" y="470" class="body">为提升生成稳定性，系统将在今晚进行模型服务维护。</text>
+  <text x="600" y="508" class="body">维护期间 AI 对话、正文生成、润色改写可能出现短暂排队。</text>
+  <text x="600" y="546" class="body">已生成的候选稿、正文、资料库内容不会受到影响。</text>
+  <rect x="600" y="604" width="680" height="96" rx="18" class="subtle"/>
+  <text x="630" y="646" class="h3">交互建议</text>
+  <text x="630" y="674" class="muted">公告详情可从用户中心入口进入，重要公告可在首页展示红点提示。</text>
+  <rect x="600" y="758" width="136" height="42" rx="14" class="accent"/>
+  <text x="634" y="784" class="white">我知道了</text>
+</svg>

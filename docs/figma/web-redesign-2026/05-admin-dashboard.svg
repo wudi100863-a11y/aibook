@@ -1,0 +1,59 @@
+<svg width="1440" height="1024" viewBox="0 0 1440 1024" fill="none" xmlns="http://www.w3.org/2000/svg">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1440" y2="1024"><stop stop-color="#F7FAFE"/><stop offset=".58" stop-color="#EEF5FB"/><stop offset="1" stop-color="#FFF8EF"/></linearGradient>
+<filter id="s" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="18" stdDeviation="24" flood-color="#17324D" flood-opacity=".09"/></filter>
+<style>.display{font-family:"PingFang SC","Microsoft YaHei",sans-serif;font-size:38px;font-weight:900;fill:#152033}.title{font-family:"PingFang SC","Microsoft YaHei",sans-serif;font-size:25px;font-weight:850;fill:#152033}.h2{font-family:"PingFang SC","Microsoft YaHei",sans-serif;font-size:19px;font-weight:850;fill:#152033}.body{font-family:"PingFang SC","Microsoft YaHei",sans-serif;font-size:15px;font-weight:500;fill:#52657D}.small{font-family:"PingFang SC","Microsoft YaHei",sans-serif;font-size:13px;font-weight:750;fill:#74859C}.tiny{font-family:"PingFang SC","Microsoft YaHei",sans-serif;font-size:11px;font-weight:750;fill:#8291A5}.blue{fill:#2F73FF}.red{fill:#E05B5B}.green{fill:#1B9B70}.white{fill:#fff}</style>
+</defs>
+<rect width="1440" height="1024" fill="url(#bg)"/>
+<g transform="translate(28 24)"><rect width="1384" height="72" rx="28" fill="#FFFFFF" fill-opacity=".74" stroke="#FFFFFF"/><circle cx="38" cy="36" r="17" fill="#172235"/><text x="66" y="43" class="h2">墨境 AI Admin</text><text x="256" y="43" class="small">v1.0.8 内测运营台</text><rect x="1164" y="18" width="94" height="36" rx="18" fill="#EAF4FF"/><text x="1188" y="41" class="tiny blue">工作台</text><rect x="1276" y="18" width="80" height="36" rx="18" fill="#172235"/><text x="1300" y="41" class="tiny white">退出</text></g>
+
+<g transform="translate(40 138)">
+<rect width="238" height="792" rx="38" fill="#FFFFFF" fill-opacity=".60" stroke="#FFFFFF"/>
+<text x="30" y="54" class="title">运营后台</text>
+<rect x="24" y="92" width="190" height="46" rx="23" fill="#172235"/><text x="54" y="121" class="small white">总览</text>
+<text x="54" y="184" class="body">邀请码</text>
+<text x="54" y="238" class="body">用户与项目</text>
+<text x="54" y="292" class="body">模型配置</text>
+<text x="54" y="346" class="body">会员与额度</text>
+<text x="54" y="400" class="body">订单管理</text>
+<text x="54" y="454" class="body">AI 稳定性</text>
+<text x="54" y="508" class="body">Skill 审核</text>
+<text x="54" y="562" class="body">内容审核</text>
+</g>
+
+<g transform="translate(318 138)">
+<text y="44" class="display">内测健康总览</text>
+<text y="80" class="body">队列、模型、额度、订单和内容审核集中观测，先发现阻塞上线的问题。</text>
+</g>
+
+<g transform="translate(318 244)">
+<g filter="url(#s)"><rect width="248" height="150" rx="34" fill="#FFFFFF" fill-opacity=".72" stroke="#FFFFFF"/><text x="28" y="44" class="small">今日 AI 任务</text><text x="28" y="88" class="title">328</text><text x="28" y="122" class="tiny green">成功率 96.4%</text></g>
+<g filter="url(#s)" transform="translate(276 0)"><rect width="248" height="150" rx="34" fill="#EAF4FF"/><text x="28" y="44" class="small blue">队列健康</text><text x="28" y="88" class="title">正常</text><text x="28" y="122" class="tiny">最久排队 4 秒</text></g>
+<g filter="url(#s)" transform="translate(552 0)"><rect width="248" height="150" rx="34" fill="#FFF3E5"/><text x="28" y="44" class="small">模型成本</text><text x="28" y="88" class="title">¥ 42.80</text><text x="28" y="122" class="tiny">毛利风险中等</text></g>
+<g filter="url(#s)" transform="translate(828 0)"><rect width="248" height="150" rx="34" fill="#172235"/><text x="28" y="44" class="small white">待处理审核</text><text x="28" y="88" class="title white">17</text><text x="28" y="122" class="tiny white" opacity=".72">内容 9 · Skill 8</text></g>
+</g>
+
+<g filter="url(#s)" transform="translate(318 432)">
+<rect width="520" height="352" rx="42" fill="#FFFFFF" fill-opacity=".68" stroke="#FFFFFF"/>
+<text x="34" y="54" class="title">AI 稳定性</text>
+<rect x="34" y="92" width="452" height="64" rx="24" fill="#F7FBFF"/><text x="58" y="130" class="small">DeepSeek V3</text><text x="362" y="130" class="small green">98% · 7.8s</text>
+<rect x="34" y="176" width="452" height="64" rx="24" fill="#FFF8EF"/><text x="58" y="214" class="small">Kimi K2</text><text x="362" y="214" class="small">93% · 12.4s</text>
+<rect x="34" y="260" width="452" height="64" rx="24" fill="#FFF1F1"/><text x="58" y="298" class="small">MiniMax Text</text><text x="344" y="298" class="small red">82% · 限流</text>
+</g>
+
+<g filter="url(#s)" transform="translate(870 432)">
+<rect width="438" height="352" rx="42" fill="#FFFFFF" fill-opacity=".68" stroke="#FFFFFF"/>
+<text x="34" y="54" class="title">10章压力指标</text>
+<text x="34" y="112" class="small">最近活跃项目</text><text x="298" y="112" class="small blue">赤壁无名</text>
+<text x="34" y="164" class="small">当前推进章数</text><text x="316" y="164" class="small">第 3 章</text>
+<text x="34" y="216" class="small">候选稿采纳率</text><text x="316" y="216" class="small green">54%</text>
+<text x="34" y="268" class="small">资料合并数量</text><text x="316" y="268" class="small">12</text>
+<rect x="34" y="296" width="370" height="34" rx="17" fill="#172235"/><text x="160" y="318" class="tiny white">查看项目健康</text>
+</g>
+
+<g filter="url(#s)" transform="translate(318 820)">
+<rect width="990" height="94" rx="34" fill="#FFFFFF" fill-opacity=".68" stroke="#FFFFFF"/>
+<text x="34" y="38" class="h2">最近异常</text>
+<text x="34" y="66" class="tiny">Job #2841 模型超时，已退回额度 · Job #2844 队列等待超过 10 秒，已提示用户 · 支付回调沙箱验签失败 1 次</text>
+</g>
+</svg>

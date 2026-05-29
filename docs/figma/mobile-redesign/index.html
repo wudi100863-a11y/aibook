@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>墨境 AI 移动端设计预览</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --bg: #eef5fb;
+      --ink: #142033;
+      --muted: #6f8095;
+      --line: rgba(255, 255, 255, 0.72);
+      --panel: rgba(255, 255, 255, 0.68);
+      --blue: #2f73ff;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      font-family: "PingFang SC", "Microsoft YaHei", system-ui, sans-serif;
+      color: var(--ink);
+      background:
+        radial-gradient(circle at 8% 8%, rgba(129, 209, 255, 0.45), transparent 28rem),
+        radial-gradient(circle at 92% 16%, rgba(255, 221, 178, 0.42), transparent 26rem),
+        linear-gradient(145deg, #fbfdff 0%, var(--bg) 52%, #fff8ef 100%);
+    }
+
+    main {
+      width: min(1500px, calc(100vw - 48px));
+      margin: 0 auto;
+      padding: 44px 0 64px;
+    }
+
+    header {
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 24px;
+      margin-bottom: 30px;
+    }
+
+    h1 {
+      margin: 0;
+      font-size: clamp(30px, 4vw, 54px);
+      letter-spacing: 0;
+      line-height: 1.05;
+    }
+
+    p {
+      margin: 12px 0 0;
+      color: var(--muted);
+      font-size: 15px;
+      line-height: 1.8;
+    }
+
+    .tag {
+      flex: 0 0 auto;
+      padding: 10px 16px;
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      background: var(--panel);
+      color: var(--blue);
+      font-size: 13px;
+      font-weight: 800;
+      backdrop-filter: blur(18px);
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(5, minmax(220px, 1fr));
+      gap: 22px;
+      align-items: start;
+      overflow-x: auto;
+      padding-bottom: 10px;
+    }
+
+    .screen {
+      min-width: 260px;
+      padding: 14px;
+      border: 1px solid var(--line);
+      border-radius: 34px;
+      background: rgba(255, 255, 255, 0.5);
+      box-shadow: 0 24px 70px rgba(25, 48, 76, 0.12);
+      backdrop-filter: blur(18px);
+    }
+
+    .screen img {
+      display: block;
+      width: 100%;
+      aspect-ratio: 430 / 932;
+      border-radius: 25px;
+      box-shadow: 0 16px 36px rgba(18, 33, 55, 0.12);
+      background: #f8fbff;
+    }
+
+    .screen h2 {
+      margin: 14px 6px 4px;
+      font-size: 15px;
+      line-height: 1.4;
+    }
+
+    .screen span {
+      display: block;
+      margin: 0 6px 4px;
+      color: var(--muted);
+      font-size: 12px;
+      line-height: 1.6;
+    }
+
+    @media (max-width: 760px) {
+      main {
+        width: min(430px, calc(100vw - 28px));
+        padding-top: 26px;
+      }
+
+      header {
+        display: block;
+      }
+
+      .tag {
+        display: inline-flex;
+        margin-top: 18px;
+      }
+
+      .grid {
+        display: block;
+        overflow: visible;
+      }
+
+      .screen {
+        margin-bottom: 22px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <div>
+        <h1>墨境 AI 移动端 App 拆分页</h1>
+        <p>真实 App 页面方向，不是官网海报。风格定位为 Apple Liquid Glass、专注写作、温润纸张、蓝青色点缀和中文长篇创作工作台。</p>
+      </div>
+      <div class="tag">430 x 932 · SVG 可导入 Figma</div>
+    </header>
+
+    <section class="grid" aria-label="移动端页面预览">
+      <article class="screen">
+        <img src="./01-ai-create.svg" alt="AI 创作页">
+        <h2>01 AI 创作</h2>
+        <span>聊天、模型选择、上下文状态、方案卡片、输入框。</span>
+      </article>
+      <article class="screen">
+        <img src="./02-editor.svg" alt="正文写作页">
+        <h2>02 正文写作</h2>
+        <span>纸张编辑器、章节状态、AI 提醒、候选稿入口。</span>
+      </article>
+      <article class="screen">
+        <img src="./03-workflow.svg" alt="十章流程页">
+        <h2>03 十章流程</h2>
+        <span>开书向导、步骤状态、下一步建议、作者确认。</span>
+      </article>
+      <article class="screen">
+        <img src="./04-knowledge.svg" alt="资料库页">
+        <h2>04 资料库</h2>
+        <span>人物、世界、伏笔、时间线和长期记忆管理。</span>
+      </article>
+      <article class="screen">
+        <img src="./05-profile.svg" alt="我的页面">
+        <h2>05 我的</h2>
+        <span>会员、额度、作品、Skill、用量流水和收益。</span>
+      </article>
+    </section>
+  </main>
+</body>
+</html>

@@ -1,0 +1,79 @@
+<svg width="1440" height="1024" viewBox="0 0 1440 1024" fill="none" xmlns="http://www.w3.org/2000/svg">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1440" y2="1024" gradientUnits="userSpaceOnUse"><stop stop-color="#FBFDFF"/><stop offset=".48" stop-color="#EEF7FF"/><stop offset="1" stop-color="#FFF8EF"/></linearGradient>
+<linearGradient id="hero" x1="848" y1="170" x2="1322" y2="742" gradientUnits="userSpaceOnUse"><stop stop-color="#FFFFFF" stop-opacity=".9"/><stop offset="1" stop-color="#FFFFFF" stop-opacity=".55"/></linearGradient>
+<linearGradient id="ink" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#16243A"/><stop offset="1" stop-color="#213B5A"/></linearGradient>
+<filter id="shadow" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="28" stdDeviation="30" flood-color="#17324D" flood-opacity=".14"/></filter>
+<filter id="soft" x="-10%" y="-10%" width="120%" height="120%"><feDropShadow dx="0" dy="10" stdDeviation="18" flood-color="#17324D" flood-opacity=".08"/></filter>
+<pattern id="paper" width="18" height="18" patternUnits="userSpaceOnUse"><path d="M18 0H0V18" stroke="#DDE8F4" stroke-opacity=".28" stroke-width="1"/></pattern>
+<style>
+.display{font-family:"PingFang SC","Microsoft YaHei",sans-serif;font-size:70px;font-weight:900;letter-spacing:0;fill:#132033}.title{font-family:"PingFang SC","Microsoft YaHei",sans-serif;font-size:26px;font-weight:850;fill:#132033}.h2{font-family:"PingFang SC","Microsoft YaHei",sans-serif;font-size:21px;font-weight:850;fill:#132033}.body{font-family:"PingFang SC","Microsoft YaHei",sans-serif;font-size:16px;font-weight:500;fill:#52657D}.small{font-family:"PingFang SC","Microsoft YaHei",sans-serif;font-size:13px;font-weight:750;fill:#74859C}.tiny{font-family:"PingFang SC","Microsoft YaHei",sans-serif;font-size:11px;font-weight:750;fill:#8291A5}.blue{fill:#2F73FF}.white{fill:#fff}.mono{font-family:"SF Mono","Consolas",monospace;font-size:12px;font-weight:700;fill:#7D8EA3}
+</style>
+</defs>
+<rect width="1440" height="1024" fill="url(#bg)"/>
+<rect width="1440" height="1024" fill="url(#paper)" opacity=".62"/>
+<path d="M884 -40L1504 310L1320 652L720 300Z" fill="#D9F1FF" opacity=".48"/>
+<path d="M1140 1024L1440 610V1024H1140Z" fill="#FFE9CC" opacity=".56"/>
+<path d="M0 786L360 1024H0V786Z" fill="#DDF4EA" opacity=".48"/>
+
+<g transform="translate(80 40)">
+<rect width="1280" height="72" rx="28" fill="#FFFFFF" fill-opacity=".72" stroke="#FFFFFF"/>
+<circle cx="36" cy="36" r="17" fill="#172235"/>
+<text x="64" y="43" class="h2">墨境 AI</text>
+<text x="212" y="43" class="small">官网</text>
+<text x="292" y="43" class="small">工作台</text>
+<text x="392" y="43" class="small">会员额度</text>
+<text x="512" y="43" class="small">Skill</text>
+<text x="1166" y="43" class="small blue">申请内测</text>
+</g>
+
+<g transform="translate(88 180)">
+<rect width="146" height="34" rx="17" fill="#EAF4FF"/>
+<text x="22" y="23" class="small blue">v1.0.8 内测版</text>
+<text x="0" y="112" class="display">长篇小说，</text>
+<text x="0" y="194" class="display">不该靠复制粘贴</text>
+<text x="0" y="276" class="display">管理上下文</text>
+<text x="2" y="340" class="body">面向网文作者的 AI 创作工作台：聊天推进章节，资料自动沉淀，候选稿确认后才写入正文。</text>
+<text x="2" y="370" class="body">从 10 万字规划到十章压力测试，让创作流程更稳定、更清晰、更可恢复。</text>
+<rect y="420" width="150" height="52" rx="26" fill="#172235"/>
+<text x="36" y="453" class="small white">开始创作</text>
+<rect x="170" y="420" width="150" height="52" rx="26" fill="#FFFFFF" fill-opacity=".72" stroke="#FFFFFF"/>
+<text x="208" y="453" class="small blue">查看演示</text>
+</g>
+
+<g filter="url(#shadow)" transform="translate(720 156)">
+<rect width="604" height="584" rx="42" fill="url(#hero)" stroke="#FFFFFF"/>
+<rect x="24" y="24" width="556" height="64" rx="26" fill="#172235"/>
+<text x="52" y="63" class="small white">AI 创作模式</text>
+<rect x="412" y="38" width="128" height="34" rx="17" fill="#FFFFFF" fill-opacity=".14"/>
+<text x="438" y="60" class="tiny white">DeepSeek V3</text>
+<rect x="24" y="112" width="338" height="398" rx="32" fill="#FFFFFF" fill-opacity=".74" stroke="#FFFFFF"/>
+<text x="52" y="152" class="h2">对话推进章节</text>
+<rect x="52" y="180" width="238" height="54" rx="20" fill="#172235"/>
+<text x="74" y="202" class="tiny white">无敌</text>
+<text x="74" y="222" class="small white">直接写第二章，保持悬念。</text>
+<rect x="52" y="256" width="278" height="82" rx="24" fill="#F4FAFF"/>
+<text x="74" y="284" class="tiny blue">贾维斯</text>
+<text x="74" y="308" class="small">我先参考人物、伏笔、上一章摘要。</text>
+<rect x="52" y="364" width="278" height="96" rx="26" fill="#172235"/>
+<text x="74" y="394" class="tiny white">方案一 · 推荐</text>
+<text x="74" y="424" class="small white">用追查军令作为章节钩子。</text>
+<rect x="386" y="112" width="194" height="132" rx="30" fill="#EAF4FF"/>
+<text x="410" y="148" class="small blue">资料库</text>
+<text x="410" y="180" class="h2">新增 3</text>
+<text x="410" y="210" class="tiny">合并 1 · 忽略 0</text>
+<rect x="386" y="268" width="194" height="112" rx="30" fill="#FFF3E5"/>
+<text x="410" y="304" class="small">候选稿</text>
+<text x="410" y="336" class="h2">2 条待确认</text>
+<rect x="386" y="404" width="194" height="106" rx="30" fill="#EDF9F3"/>
+<text x="410" y="440" class="small">十章流程</text>
+<text x="410" y="472" class="h2">6 / 10</text>
+</g>
+
+<g transform="translate(88 802)">
+<g filter="url(#soft)"><rect width="292" height="112" rx="32" fill="#FFFFFF" fill-opacity=".74" stroke="#FFFFFF"/><text x="28" y="40" class="small blue">AI 原生</text><text x="28" y="72" class="h2">聊天直接驱动工作台</text><text x="28" y="96" class="tiny">候选稿、流程、资料都有反馈</text></g>
+<g filter="url(#soft)" transform="translate(324 0)"><rect width="292" height="112" rx="32" fill="#FFFFFF" fill-opacity=".74" stroke="#FFFFFF"/><text x="28" y="40" class="small blue">长篇记忆</text><text x="28" y="72" class="h2">资料分组不串项目</text><text x="28" y="96" class="tiny">人物、世界、伏笔、时间线</text></g>
+<g filter="url(#soft)" transform="translate(648 0)"><rect width="292" height="112" rx="32" fill="#FFFFFF" fill-opacity=".74" stroke="#FFFFFF"/><text x="28" y="40" class="small blue">内测可控</text><text x="28" y="72" class="h2">会员额度与队列状态</text><text x="28" y="96" class="tiny">成功扣费，失败退回</text></g>
+<g filter="url(#soft)" transform="translate(972 0)"><rect width="292" height="112" rx="32" fill="#172235"/><text x="28" y="40" class="small white">上线准备</text><text x="28" y="72" class="h2 white">后台可观测</text><text x="28" y="96" class="tiny white" opacity=".72">模型、任务、订单、审核</text></g>
+</g>
+</svg>

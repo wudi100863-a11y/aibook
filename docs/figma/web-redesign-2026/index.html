@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>墨境 AI Web 2026 设计预览</title>
+  <style>
+    :root {
+      --bg: #edf5fb;
+      --ink: #142033;
+      --muted: #6f8095;
+      --glass: rgba(255, 255, 255, 0.68);
+      --line: rgba(255, 255, 255, 0.76);
+      --blue: #2f73ff;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      font-family: "PingFang SC", "Microsoft YaHei", system-ui, sans-serif;
+      color: var(--ink);
+      background:
+        radial-gradient(circle at 12% 12%, rgba(117, 207, 255, .42), transparent 32rem),
+        radial-gradient(circle at 92% 10%, rgba(255, 221, 180, .46), transparent 28rem),
+        linear-gradient(145deg, #fbfdff 0%, var(--bg) 54%, #fff8ef 100%);
+    }
+
+    main {
+      width: min(1480px, calc(100vw - 56px));
+      margin: 0 auto;
+      padding: 46px 0 72px;
+    }
+
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      gap: 24px;
+      margin-bottom: 34px;
+    }
+
+    h1 {
+      margin: 0;
+      font-size: clamp(32px, 4vw, 58px);
+      letter-spacing: 0;
+      line-height: 1.05;
+    }
+
+    p {
+      max-width: 820px;
+      margin: 14px 0 0;
+      color: var(--muted);
+      font-size: 15px;
+      line-height: 1.8;
+    }
+
+    .tag {
+      flex: 0 0 auto;
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      padding: 10px 16px;
+      background: var(--glass);
+      color: var(--blue);
+      font-size: 13px;
+      font-weight: 800;
+      backdrop-filter: blur(18px);
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 28px;
+    }
+
+    .screen {
+      padding: 16px;
+      border: 1px solid var(--line);
+      border-radius: 34px;
+      background: rgba(255, 255, 255, .52);
+      box-shadow: 0 26px 70px rgba(25, 48, 76, .12);
+      backdrop-filter: blur(18px);
+    }
+
+    .screen.wide {
+      grid-column: 1 / -1;
+    }
+
+    .screen img {
+      display: block;
+      width: 100%;
+      aspect-ratio: 1440 / 1024;
+      border-radius: 24px;
+      background: #f8fbff;
+      box-shadow: 0 16px 36px rgba(18, 33, 55, .12);
+    }
+
+    .screen h2 {
+      margin: 16px 8px 4px;
+      font-size: 17px;
+      line-height: 1.4;
+    }
+
+    .screen span {
+      display: block;
+      margin: 0 8px 6px;
+      color: var(--muted);
+      font-size: 12px;
+      line-height: 1.7;
+    }
+
+    @media (max-width: 920px) {
+      main {
+        width: min(680px, calc(100vw - 28px));
+        padding-top: 28px;
+      }
+
+      header {
+        display: block;
+      }
+
+      .tag {
+        display: inline-flex;
+        margin-top: 18px;
+      }
+
+      .grid {
+        display: block;
+      }
+
+      .screen {
+        margin-bottom: 24px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <div>
+        <h1>墨境 AI Web 2026 设计包</h1>
+        <p>桌面 Web 端重新设计，不是移动端放大。方向是玻璃层级、Bento 信息组织、命令栏、AI 原生反馈、大面积主工作区和温润纸张感。</p>
+      </div>
+      <div class="tag">1440 x 1024 · SVG 可导入 Figma</div>
+    </header>
+
+    <section class="grid">
+      <article class="screen wide">
+        <img src="./01-official-home.svg" alt="官网首页">
+        <h2>01 官网首页</h2>
+        <span>公网品牌首页，强调产品演示感、内测入口和长篇写作价值。</span>
+      </article>
+      <article class="screen">
+        <img src="./02-ai-workspace.svg" alt="AI 工作台">
+        <h2>02 AI 工作台</h2>
+        <span>对话成为主内容，模型直选、任务阶段、资料更新和流程状态清晰可见。</span>
+      </article>
+      <article class="screen">
+        <img src="./03-editor-workspace.svg" alt="正文写作工作台">
+        <h2>03 正文写作</h2>
+        <span>纸张编辑器居中，章节、候选稿和一致性检查作为辅助工具。</span>
+      </article>
+      <article class="screen">
+        <img src="./04-user-center.svg" alt="用户中心">
+        <h2>04 用户中心</h2>
+        <span>会员、额度、作品、Skill、用量流水和收益，作为工作台外的个人入口。</span>
+      </article>
+      <article class="screen">
+        <img src="./05-admin-dashboard.svg" alt="后台总览">
+        <h2>05 后台总览</h2>
+        <span>运营、模型、队列、订单、审核和 10 章压力指标集中观测。</span>
+      </article>
+    </section>
+  </main>
+</body>
+</html>

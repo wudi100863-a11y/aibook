@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="1024" viewBox="0 0 1440 1024">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f7f8fb"/>
+      <stop offset="1" stop-color="#eef3f4"/>
+    </linearGradient>
+    <linearGradient id="coverBlue" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#eaf4ff"/>
+      <stop offset="1" stop-color="#90c2ff"/>
+    </linearGradient>
+    <linearGradient id="coverGreen" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f4fff8"/>
+      <stop offset="1" stop-color="#9addbd"/>
+    </linearGradient>
+    <linearGradient id="coverViolet" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fbf9ff"/>
+      <stop offset="1" stop-color="#b9a8ff"/>
+    </linearGradient>
+    <filter id="shadow" x="-8%" y="-8%" width="116%" height="116%">
+      <feDropShadow dx="0" dy="14" stdDeviation="22" flood-color="#1d2b3a" flood-opacity="0.10"/>
+    </filter>
+    <style>
+      .screen { fill: url(#bg); }
+      .panel { fill: rgba(255,255,255,0.9); stroke: #dfe4ea; stroke-width: 1; filter: url(#shadow); }
+      .card { fill: #ffffff; stroke: #e1e6ed; stroke-width: 1; filter: url(#shadow); }
+      .plain { fill: #ffffff; stroke: #e1e6ed; stroke-width: 1; }
+      .subtle { fill: #f3f5f8; stroke: #e1e6ed; stroke-width: 1; }
+      .softBlue { fill: #e7f1ff; stroke: #c9dfff; stroke-width: 1; }
+      .softGreen { fill: #edf9f2; stroke: #cdebd8; stroke-width: 1; }
+      .accent { fill: #0a84ff; }
+      .h1 { font: 700 28px -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", sans-serif; fill: #171a1f; }
+      .h2 { font: 700 20px -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", sans-serif; fill: #171a1f; }
+      .h3 { font: 700 16px -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", sans-serif; fill: #171a1f; }
+      .body { font: 400 14px -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", sans-serif; fill: #374151; }
+      .muted { font: 400 13px -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", sans-serif; fill: #747b86; }
+      .small { font: 400 12px -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", sans-serif; fill: #747b86; }
+      .strong { font: 700 12px -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", sans-serif; fill: #374151; }
+      .white { font: 700 13px -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", sans-serif; fill: #ffffff; }
+    </style>
+  </defs>
+  <rect width="1440" height="1024" class="screen"/>
+  <rect x="32" y="32" width="1376" height="960" rx="24" class="panel"/>
+  <rect x="64" y="64" width="1312" height="118" rx="24" class="card"/>
+  <text x="100" y="114" class="h1">热门小说</text>
+  <text x="100" y="148" class="body">榜单、分类、作品卡片与阅读热度。封面为设计占位，不依赖远程图片。</text>
+  <rect x="1024" y="100" width="84" height="34" rx="17" class="accent"/>
+  <text x="1050" y="122" class="white">全部</text>
+  <rect x="1122" y="100" width="84" height="34" rx="17" class="plain"/>
+  <text x="1148" y="122" class="strong">玄幻</text>
+  <rect x="1220" y="100" width="84" height="34" rx="17" class="plain"/>
+  <text x="1246" y="122" class="strong">悬疑</text>
+  <rect x="1318" y="100" width="84" height="34" rx="17" class="plain"/>
+  <text x="1344" y="122" class="strong">都市</text>
+  <rect x="64" y="220" width="360" height="740" rx="24" class="card"/>
+  <text x="100" y="268" class="h2">热度榜</text>
+  <rect x="100" y="308" width="272" height="72" rx="18" class="softBlue"/>
+  <text x="128" y="352" class="h3">01 乱世风起黄天策</text>
+  <text x="128" y="372" class="small">热度 98.7</text>
+  <rect x="100" y="404" width="272" height="72" rx="18" class="plain"/>
+  <text x="128" y="448" class="h3">02 星门尽头</text>
+  <text x="128" y="468" class="small">热度 95.1</text>
+  <rect x="100" y="500" width="272" height="72" rx="18" class="plain"/>
+  <text x="128" y="544" class="h3">03 旧城档案</text>
+  <text x="128" y="564" class="small">热度 92.4</text>
+  <rect x="100" y="632" width="272" height="220" rx="20" class="subtle"/>
+  <text x="128" y="674" class="h3">榜单说明</text>
+  <text x="128" y="708" class="muted">热度由阅读、收藏、评论</text>
+  <text x="128" y="734" class="muted">和近期增长共同计算。</text>
+  <rect x="464" y="220" width="912" height="740" rx="24" class="card"/>
+  <text x="500" y="268" class="h2">作品卡片</text>
+  <rect x="500" y="312" width="400" height="236" rx="22" class="plain"/>
+  <rect x="530" y="344" width="110" height="156" rx="16" fill="url(#coverBlue)"/>
+  <text x="560" y="426" class="white">封面</text>
+  <text x="670" y="366" class="h3">乱世风起黄天策</text>
+  <text x="670" y="396" class="muted">作者：无界写作者</text>
+  <text x="670" y="434" class="body">黄天符现世，少年在乱世里寻找</text>
+  <text x="670" y="460" class="body">新的秩序与盟友。</text>
+  <rect x="670" y="486" width="92" height="30" rx="15" class="softBlue"/>
+  <text x="692" y="506" class="strong">玄幻</text>
+  <rect x="932" y="312" width="400" height="236" rx="22" class="plain"/>
+  <rect x="962" y="344" width="110" height="156" rx="16" fill="url(#coverGreen)"/>
+  <text x="992" y="426" class="white">封面</text>
+  <text x="1102" y="366" class="h3">星门尽头</text>
+  <text x="1102" y="396" class="muted">作者：南窗</text>
+  <text x="1102" y="434" class="body">舰队穿过最后一扇星门，</text>
+  <text x="1102" y="460" class="body">发现文明残响。</text>
+  <rect x="1102" y="486" width="92" height="30" rx="15" class="softGreen"/>
+  <text x="1124" y="506" class="strong">科幻</text>
+  <rect x="500" y="584" width="400" height="236" rx="22" class="plain"/>
+  <rect x="530" y="616" width="110" height="156" rx="16" fill="url(#coverViolet)"/>
+  <text x="560" y="698" class="white">封面</text>
+  <text x="670" y="638" class="h3">旧城档案</text>
+  <text x="670" y="668" class="muted">作者：澄明</text>
+  <text x="670" y="706" class="body">旧城档案室里，每一页失踪记录</text>
+  <text x="670" y="732" class="body">都指向同一场雨夜。</text>
+  <rect x="670" y="758" width="92" height="30" rx="15" fill="#f5f1ff" stroke="#ded4ff"/>
+  <text x="692" y="778" class="strong">悬疑</text>
+  <rect x="932" y="584" width="400" height="236" rx="22" class="plain"/>
+  <rect x="962" y="616" width="110" height="156" rx="16" fill="#fff1d8"/>
+  <text x="992" y="698" class="white">封面</text>
+  <text x="1102" y="638" class="h3">长标题作品名换行示例</text>
+  <text x="1102" y="666" class="h3">不挤压卡片布局</text>
+  <text x="1102" y="698" class="muted">作者：青灯</text>
+  <text x="1102" y="736" class="body">长标题拆成两行，简介仍然</text>
+  <text x="1102" y="762" class="body">保留可阅读空间。</text>
+</svg>
